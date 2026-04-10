@@ -8,7 +8,7 @@
 - Near-duplicate rate on the 5k sample: **0.64%**
 - Largest cross-task overlap: **hate_speech (51 shared sentences)**
 - Unique cross-task conflict rows: **12**
-- Read: Dataset size rank: 6 of 8.
+- Dataset size rank: **6 of 8**
 
 ## Label-Noise Audit
 - MiniLM issue rate: **20.26%**
@@ -17,14 +17,14 @@
 - Rows flagged by at least one probe: **1,475 / 5,000 (29.50%)**
 - Rows flagged by all three probes: **552 / 5,000 (11.04%)**
 - Ambiguous flagged rows (1/3 or 2/3 votes): **923**
-- Read: Mean noise rank: 6 of 8.
+- Mean noise rank: **6 of 8**
 
 ## Baseline Transfer
 - Accuracy: **0.6220**
 - Macro-F1: **0.5935**
 - Positive-class F1: **0.7011**
 - Evaluation sample: **5,000 rows**
-- Read: This is one of the stronger zero-shot transfer results in the benchmark.
+- Macro-F1 rank: **2 of 8**
 
 ## LLM Judge Check
 - Flagged rows reviewed: **100**
@@ -33,5 +33,5 @@
 - LLM positive rate: **41.00%**
 - Positive-rate shift: **down by 9.00%**
 - Positive-class F1 against the given labels: **0.330**
-- Read: LLM disagreement rank: 3 of 8.
+- LLM disagreement rank: **3 of 8**
 

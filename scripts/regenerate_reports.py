@@ -38,46 +38,8 @@ def overlap_summary(overlap_df: pd.DataFrame) -> dict[str, dict[str, int | str]]
     return best
 
 
-def size_note(rank: int, n_tasks: int) -> str:
-    if rank == 1:
-        return "This is the largest task in the benchmark."
-    if rank == n_tasks:
-        return "This is the smallest task in the benchmark."
-    if rank <= 2:
-        return "This is one of the two largest tasks in the benchmark."
-    if rank >= n_tasks - 1:
-        return "This is one of the two smallest tasks in the benchmark."
-    return f"Dataset size rank: {rank} of {n_tasks}."
-
-
-def noise_note(rank: int, n_tasks: int) -> str:
-    if rank == 1:
-        return "This is the noisiest task in the current run."
-    if rank <= 2:
-        return "This is one of the two noisiest tasks in the current run."
-    if rank >= n_tasks - 1:
-        return "This is among the cleanest tasks in the current run."
-    return f"Mean noise rank: {rank} of {n_tasks}."
-
-
-def baseline_note(rank: int, n_tasks: int) -> str:
-    if rank == 1:
-        return "This is the strongest zero-shot transfer result in the benchmark."
-    if rank <= 2:
-        return "This is one of the stronger zero-shot transfer results in the benchmark."
-    if rank >= n_tasks - 1:
-        return "This is among the weakest zero-shot transfer results in the benchmark."
-    return f"Macro-F1 rank: {rank} of {n_tasks}."
-
-
-def llm_note(rank: int, n_tasks: int) -> str:
-    if rank == 1:
-        return "LLM disagreement is highest here, so the flagged pool looks especially unstable."
-    if rank <= 2:
-        return "LLM disagreement is high relative to the rest of the benchmark."
-    if rank >= n_tasks - 1:
-        return "LLM disagreement is low relative to the rest of the benchmark."
-    return f"LLM disagreement rank: {rank} of {n_tasks}."
+def rank_text(rank: int, n_tasks: int) -> str:
+    return f"**{rank} of {n_tasks}**"
 
 
 def build_report(
@@ -121,21 +83,21 @@ def build_report(
         f"- Near-duplicate rate on the 5k sample: **{pct(float(master_row['near_dup_rate']))}**",
         overlap_line,
         f"- Unique cross-task conflict rows: **{int(master_row['cross_task_conflict_rows'])}**",
-        f"- Read: {size_note(size_ranks[task], n_tasks)}",
+        f"- Dataset size rank: {rank_text(size_ranks[task], n_tasks)}",
         "",
         "## Label-Noise Audit",
         *probe_lines,
         f"- Rows flagged by at least one probe: **{int(master_row['suspicion_count_any']):,} / 5,000 ({pct(float(master_row['suspicion_rate_any']))})**",
         f"- Rows flagged by all three probes: **{int(master_row['suspicion_count_consensus_3of3']):,} / 5,000 ({pct(float(master_row['unanimous_rate']))})**",
         f"- Ambiguous flagged rows (1/3 or 2/3 votes): **{int(master_row['n_disputed']):,}**",
-        f"- Read: {noise_note(noise_ranks[task], n_tasks)}",
+        f"- Mean noise rank: {rank_text(noise_ranks[task], n_tasks)}",
         "",
         "## Baseline Transfer",
         f"- Accuracy: **{float(master_row['accuracy']):.4f}**",
         f"- Macro-F1: **{float(master_row['f1_macro']):.4f}**",
         f"- Positive-class F1: **{float(master_row['f1_biased']):.4f}**",
         f"- Evaluation sample: **{int(master_row['n_evaluated']):,} rows**",
-        f"- Read: {baseline_note(baseline_ranks[task], n_tasks)}",
+        f"- Macro-F1 rank: {rank_text(baseline_ranks[task], n_tasks)}",
         "",
         "## LLM Judge Check",
         f"- Flagged rows reviewed: **{int(llm_row['n_evaluated'])}**",
@@ -144,7 +106,7 @@ def build_report(
         f"- LLM positive rate: **{pct(float(llm_row['llm_pos_rate']))}**",
         f"- Positive-rate shift: **{shift_text}**",
         f"- Positive-class F1 against the given labels: **{float(llm_row['f1_pos1']):.3f}**",
-        f"- Read: {llm_note(llm_ranks[task], n_tasks)}",
+        f"- LLM disagreement rank: {rank_text(llm_ranks[task], n_tasks)}",
         "",
     ]
     return "\n".join(lines)

@@ -2,8 +2,8 @@
 """Export per-task CSVs of consensus-flagged rows for manual audit.
 
 Uses `suspicion.rows` from `results/03_label_noise.json` and writes one CSV
-per task plus a combined file. These exports are lightweight views over the
-committed JSON; they do not create new model outputs.
+per task plus a combined file. These exports reuse the committed JSON and do
+not create new model outputs.
 
 Usage (from project root):
     python scripts/export_top_flagged_to_csv.py

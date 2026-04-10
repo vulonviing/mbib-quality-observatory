@@ -8,7 +8,7 @@
 - Near-duplicate rate on the 5k sample: **0.36%**
 - Largest cross-task overlap: **fake_news (5,230 shared sentences)**
 - Unique cross-task conflict rows: **2**
-- Read: This is the smallest task in the benchmark.
+- Dataset size rank: **8 of 8**
 
 ## Label-Noise Audit
 - MiniLM issue rate: **40.00%**
@@ -17,14 +17,14 @@
 - Rows flagged by at least one probe: **2,716 / 5,000 (54.32%)**
 - Rows flagged by all three probes: **1,208 / 5,000 (24.16%)**
 - Ambiguous flagged rows (1/3 or 2/3 votes): **1,508**
-- Read: This is one of the two noisiest tasks in the current run.
+- Mean noise rank: **2 of 8**
 
 ## Baseline Transfer
 - Accuracy: **0.5456**
 - Macro-F1: **0.5284**
 - Positive-class F1: **0.4382**
 - Evaluation sample: **5,000 rows**
-- Read: Macro-F1 rank: 4 of 8.
+- Macro-F1 rank: **4 of 8**
 
 ## LLM Judge Check
 - Flagged rows reviewed: **100**
@@ -33,5 +33,5 @@
 - LLM positive rate: **45.00%**
 - Positive-rate shift: **down by 4.00%**
 - Positive-class F1 against the given labels: **0.362**
-- Read: LLM disagreement rank: 4 of 8.
+- LLM disagreement rank: **4 of 8**
 

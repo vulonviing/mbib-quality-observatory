@@ -1,4 +1,4 @@
-"""Plotting helpers shared between notebooks and the Streamlit app."""
+"""Plotting helpers shared between notebooks."""
 from __future__ import annotations
 import matplotlib.pyplot as plt
 import seaborn as sns
