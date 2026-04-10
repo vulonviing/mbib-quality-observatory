@@ -1,0 +1,874 @@
+{
+  "cognitive_bias": {
+    "balance": {
+      "n_total": 7092,
+      "n_classes": 2,
+      "counts": {
+        "0": 3546,
+        "1": 3546
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 18.05,
+      "median_words": 17,
+      "std_words": 7.82,
+      "min_words": 2,
+      "max_words": 63,
+      "p95_words": 33
+    },
+    "vocab": {
+      "vocab_size_sample": 8835,
+      "tokens_sample": 90494,
+      "top_tokens": [
+        [
+          "the",
+          4743
+        ],
+        [
+          "in",
+          2394
+        ],
+        [
+          "to",
+          2303
+        ],
+        [
+          "of",
+          2252
+        ],
+        [
+          "a",
+          1820
+        ],
+        [
+          "and",
+          1337
+        ],
+        [
+          "says",
+          1194
+        ],
+        [
+          "for",
+          987
+        ],
+        [
+          "is",
+          878
+        ],
+        [
+          "that",
+          877
+        ],
+        [
+          "on",
+          743
+        ],
+        [
+          "has",
+          604
+        ],
+        [
+          "have",
+          582
+        ],
+        [
+          "are",
+          538
+        ],
+        [
+          "percent",
+          514
+        ],
+        [
+          "than",
+          496
+        ],
+        [
+          "was",
+          458
+        ],
+        [
+          "state",
+          429
+        ],
+        [
+          "by",
+          428
+        ],
+        [
+          "obama",
+          422
+        ]
+      ]
+    }
+  },
+  "fake_news": {
+    "balance": {
+      "n_total": 8542,
+      "n_classes": 2,
+      "counts": {
+        "0": 4271,
+        "1": 4271
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 17.41,
+      "median_words": 16,
+      "std_words": 7.33,
+      "min_words": 2,
+      "max_words": 63,
+      "p95_words": 31
+    },
+    "vocab": {
+      "vocab_size_sample": 9240,
+      "tokens_sample": 87139,
+      "top_tokens": [
+        [
+          "the",
+          4199
+        ],
+        [
+          "in",
+          2418
+        ],
+        [
+          "of",
+          2125
+        ],
+        [
+          "to",
+          2117
+        ],
+        [
+          "a",
+          1643
+        ],
+        [
+          "and",
+          1216
+        ],
+        [
+          "says",
+          999
+        ],
+        [
+          "for",
+          844
+        ],
+        [
+          "is",
+          836
+        ],
+        [
+          "that",
+          787
+        ],
+        [
+          "on",
+          749
+        ],
+        [
+          "has",
+          558
+        ],
+        [
+          "are",
+          548
+        ],
+        [
+          "have",
+          525
+        ],
+        [
+          "was",
+          468
+        ],
+        [
+          "at",
+          416
+        ],
+        [
+          "by",
+          402
+        ],
+        [
+          "s",
+          398
+        ],
+        [
+          "it",
+          397
+        ],
+        [
+          "with",
+          389
+        ]
+      ]
+    }
+  },
+  "gender_bias": {
+    "balance": {
+      "n_total": 17939,
+      "n_classes": 2,
+      "counts": {
+        "0": 8969,
+        "1": 8970
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 16.24,
+      "median_words": 16,
+      "std_words": 7.12,
+      "min_words": 1,
+      "max_words": 48,
+      "p95_words": 28
+    },
+    "vocab": {
+      "vocab_size_sample": 9431,
+      "tokens_sample": 81356,
+      "top_tokens": [
+        [
+          "a",
+          2379
+        ],
+        [
+          "the",
+          2376
+        ],
+        [
+          "are",
+          2343
+        ],
+        [
+          "is",
+          2117
+        ],
+        [
+          "i",
+          1735
+        ],
+        [
+          "to",
+          1633
+        ],
+        [
+          "and",
+          1558
+        ],
+        [
+          "of",
+          1127
+        ],
+        [
+          "that",
+          1112
+        ],
+        [
+          "you",
+          904
+        ],
+        [
+          "it",
+          796
+        ],
+        [
+          "in",
+          791
+        ],
+        [
+          "not",
+          687
+        ],
+        [
+          "people",
+          670
+        ],
+        [
+          "my",
+          662
+        ],
+        [
+          "for",
+          593
+        ],
+        [
+          "all",
+          549
+        ],
+        [
+          "but",
+          516
+        ],
+        [
+          "they",
+          504
+        ],
+        [
+          "mkr",
+          503
+        ]
+      ]
+    }
+  },
+  "hate_speech": {
+    "balance": {
+      "n_total": 339010,
+      "n_classes": 2,
+      "counts": {
+        "0": 169505,
+        "1": 169505
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 50.44,
+      "median_words": 35,
+      "std_words": 45.16,
+      "min_words": 1,
+      "max_words": 312,
+      "p95_words": 159
+    },
+    "vocab": {
+      "vocab_size_sample": 18765,
+      "tokens_sample": 249048,
+      "top_tokens": [
+        [
+          "the",
+          11832
+        ],
+        [
+          "to",
+          6886
+        ],
+        [
+          "and",
+          6042
+        ],
+        [
+          "a",
+          5473
+        ],
+        [
+          "of",
+          5304
+        ],
+        [
+          "is",
+          4166
+        ],
+        [
+          "that",
+          3514
+        ],
+        [
+          "in",
+          3501
+        ],
+        [
+          "you",
+          2997
+        ],
+        [
+          "it",
+          2802
+        ],
+        [
+          "i",
+          2746
+        ],
+        [
+          "for",
+          2416
+        ],
+        [
+          "are",
+          2163
+        ],
+        [
+          "s",
+          2092
+        ],
+        [
+          "not",
+          1875
+        ],
+        [
+          "t",
+          1661
+        ],
+        [
+          "they",
+          1658
+        ],
+        [
+          "this",
+          1601
+        ],
+        [
+          "with",
+          1587
+        ],
+        [
+          "on",
+          1555
+        ]
+      ]
+    }
+  },
+  "linguistic_bias": {
+    "balance": {
+      "n_total": 401862,
+      "n_classes": 2,
+      "counts": {
+        "0": 200931,
+        "1": 200931
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 47.98,
+      "median_words": 27,
+      "std_words": 69.27,
+      "min_words": 1,
+      "max_words": 2324,
+      "p95_words": 255
+    },
+    "vocab": {
+      "vocab_size_sample": 24010,
+      "tokens_sample": 234605,
+      "top_tokens": [
+        [
+          "the",
+          14913
+        ],
+        [
+          "of",
+          7206
+        ],
+        [
+          "and",
+          6010
+        ],
+        [
+          "to",
+          5688
+        ],
+        [
+          "in",
+          5489
+        ],
+        [
+          "a",
+          5441
+        ],
+        [
+          "that",
+          2561
+        ],
+        [
+          "is",
+          2522
+        ],
+        [
+          "s",
+          2313
+        ],
+        [
+          "for",
+          2075
+        ],
+        [
+          "on",
+          1871
+        ],
+        [
+          "as",
+          1781
+        ],
+        [
+          "was",
+          1667
+        ],
+        [
+          "by",
+          1640
+        ],
+        [
+          "with",
+          1332
+        ],
+        [
+          "it",
+          1212
+        ],
+        [
+          "he",
+          1100
+        ],
+        [
+          "from",
+          1039
+        ],
+        [
+          "his",
+          1039
+        ],
+        [
+          "an",
+          1032
+        ]
+      ]
+    }
+  },
+  "political_bias": {
+    "balance": {
+      "n_total": 17702,
+      "n_classes": 2,
+      "counts": {
+        "0": 8851,
+        "1": 8851
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 39.19,
+      "median_words": 31,
+      "std_words": 32.61,
+      "min_words": 1,
+      "max_words": 525,
+      "p95_words": 101
+    },
+    "vocab": {
+      "vocab_size_sample": 16637,
+      "tokens_sample": 195022,
+      "top_tokens": [
+        [
+          "the",
+          10488
+        ],
+        [
+          "to",
+          5456
+        ],
+        [
+          "of",
+          4705
+        ],
+        [
+          "and",
+          4489
+        ],
+        [
+          "a",
+          3943
+        ],
+        [
+          "in",
+          3343
+        ],
+        [
+          "that",
+          2989
+        ],
+        [
+          "s",
+          2441
+        ],
+        [
+          "is",
+          2134
+        ],
+        [
+          "for",
+          1715
+        ],
+        [
+          "it",
+          1537
+        ],
+        [
+          "on",
+          1486
+        ],
+        [
+          "he",
+          1455
+        ],
+        [
+          "was",
+          1378
+        ],
+        [
+          "trump",
+          1260
+        ],
+        [
+          "as",
+          1199
+        ],
+        [
+          "with",
+          1191
+        ],
+        [
+          "this",
+          1144
+        ],
+        [
+          "are",
+          1075
+        ],
+        [
+          "his",
+          1026
+        ]
+      ]
+    }
+  },
+  "racial_bias": {
+    "balance": {
+      "n_total": 9788,
+      "n_classes": 2,
+      "counts": {
+        "0": 4894,
+        "1": 4894
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 17.92,
+      "median_words": 18,
+      "std_words": 7.1,
+      "min_words": 1,
+      "max_words": 41,
+      "p95_words": 29
+    },
+    "vocab": {
+      "vocab_size_sample": 8293,
+      "tokens_sample": 89939,
+      "top_tokens": [
+        [
+          "are",
+          3930
+        ],
+        [
+          "is",
+          2985
+        ],
+        [
+          "the",
+          2846
+        ],
+        [
+          "a",
+          2287
+        ],
+        [
+          "and",
+          1952
+        ],
+        [
+          "to",
+          1602
+        ],
+        [
+          "that",
+          1454
+        ],
+        [
+          "people",
+          1286
+        ],
+        [
+          "of",
+          1191
+        ],
+        [
+          "i",
+          1168
+        ],
+        [
+          "you",
+          1108
+        ],
+        [
+          "black",
+          991
+        ],
+        [
+          "jews",
+          875
+        ],
+        [
+          "all",
+          844
+        ],
+        [
+          "not",
+          761
+        ],
+        [
+          "in",
+          755
+        ],
+        [
+          "my",
+          719
+        ],
+        [
+          "it",
+          633
+        ],
+        [
+          "this",
+          573
+        ],
+        [
+          "so",
+          560
+        ]
+      ]
+    }
+  },
+  "text_level_bias": {
+    "balance": {
+      "n_total": 9018,
+      "n_classes": 2,
+      "counts": {
+        "0": 4509,
+        "1": 4509
+      },
+      "percentages": {
+        "0": 0.5,
+        "1": 0.5
+      },
+      "imbalance_ratio": 1.0
+    },
+    "length": {
+      "mean_words": 34.49,
+      "median_words": 17,
+      "std_words": 68.25,
+      "min_words": 1,
+      "max_words": 1862,
+      "p95_words": 117
+    },
+    "vocab": {
+      "vocab_size_sample": 15519,
+      "tokens_sample": 170558,
+      "top_tokens": [
+        [
+          "the",
+          6458
+        ],
+        [
+          "to",
+          4359
+        ],
+        [
+          "a",
+          4036
+        ],
+        [
+          "and",
+          3679
+        ],
+        [
+          "of",
+          3171
+        ],
+        [
+          "i",
+          3099
+        ],
+        [
+          "you",
+          2688
+        ],
+        [
+          "that",
+          2612
+        ],
+        [
+          "is",
+          2609
+        ],
+        [
+          "it",
+          2505
+        ],
+        [
+          "in",
+          1984
+        ],
+        [
+          "s",
+          1861
+        ],
+        [
+          "t",
+          1621
+        ],
+        [
+          "they",
+          1457
+        ],
+        [
+          "for",
+          1371
+        ],
+        [
+          "this",
+          1330
+        ],
+        [
+          "are",
+          1306
+        ],
+        [
+          "not",
+          1077
+        ],
+        [
+          "on",
+          1048
+        ],
+        [
+          "be",
+          1011
+        ]
+      ]
+    }
+  }
+}

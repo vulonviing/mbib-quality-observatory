@@ -1,0 +1,202 @@
+{
+  "cognitive_bias": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 2000,
+      "bge_small": 1925,
+      "e5_small": 1905
+    },
+    "n_flagged_by_k_probes": {
+      "0": 2284,
+      "1": 810,
+      "2": 698,
+      "3": 1208
+    },
+    "n_unanimous_issues": 1208,
+    "n_majority_issues": 1906,
+    "n_disputed": 1508,
+    "n_union_flagged": 2716,
+    "unanimous_rate": 0.2416,
+    "union_rate": 0.5432
+  },
+  "fake_news": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 1878,
+      "bge_small": 1790,
+      "e5_small": 1810
+    },
+    "n_flagged_by_k_probes": {
+      "0": 2343,
+      "1": 864,
+      "2": 765,
+      "3": 1028
+    },
+    "n_unanimous_issues": 1028,
+    "n_majority_issues": 1793,
+    "n_disputed": 1629,
+    "n_union_flagged": 2657,
+    "unanimous_rate": 0.2056,
+    "union_rate": 0.5314
+  },
+  "gender_bias": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 587,
+      "bge_small": 579,
+      "e5_small": 615
+    },
+    "n_flagged_by_k_probes": {
+      "0": 4086,
+      "1": 367,
+      "2": 227,
+      "3": 320
+    },
+    "n_unanimous_issues": 320,
+    "n_majority_issues": 547,
+    "n_disputed": 594,
+    "n_union_flagged": 914,
+    "unanimous_rate": 0.064,
+    "union_rate": 0.1828
+  },
+  "hate_speech": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 789,
+      "bge_small": 591,
+      "e5_small": 651
+    },
+    "n_flagged_by_k_probes": {
+      "0": 3867,
+      "1": 533,
+      "2": 302,
+      "3": 298
+    },
+    "n_unanimous_issues": 298,
+    "n_majority_issues": 600,
+    "n_disputed": 835,
+    "n_union_flagged": 1133,
+    "unanimous_rate": 0.0596,
+    "union_rate": 0.2266
+  },
+  "linguistic_bias": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 1976,
+      "bge_small": 2014,
+      "e5_small": 1936
+    },
+    "n_flagged_by_k_probes": {
+      "0": 1968,
+      "1": 1108,
+      "2": 954,
+      "3": 970
+    },
+    "n_unanimous_issues": 970,
+    "n_majority_issues": 1924,
+    "n_disputed": 2062,
+    "n_union_flagged": 3032,
+    "unanimous_rate": 0.194,
+    "union_rate": 0.6064
+  },
+  "political_bias": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 1309,
+      "bge_small": 1225,
+      "e5_small": 1134
+    },
+    "n_flagged_by_k_probes": {
+      "0": 3122,
+      "1": 729,
+      "2": 508,
+      "3": 641
+    },
+    "n_unanimous_issues": 641,
+    "n_majority_issues": 1149,
+    "n_disputed": 1237,
+    "n_union_flagged": 1878,
+    "unanimous_rate": 0.1282,
+    "union_rate": 0.3756
+  },
+  "racial_bias": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 1159,
+      "bge_small": 1074,
+      "e5_small": 1148
+    },
+    "n_flagged_by_k_probes": {
+      "0": 3270,
+      "1": 668,
+      "2": 473,
+      "3": 589
+    },
+    "n_unanimous_issues": 589,
+    "n_majority_issues": 1062,
+    "n_disputed": 1141,
+    "n_union_flagged": 1730,
+    "unanimous_rate": 0.1178,
+    "union_rate": 0.346
+  },
+  "text_level_bias": {
+    "probes": [
+      "minilm",
+      "bge_small",
+      "e5_small"
+    ],
+    "n_sampled": 5000,
+    "per_probe_flagged": {
+      "minilm": 1013,
+      "bge_small": 973,
+      "e5_small": 963
+    },
+    "n_flagged_by_k_probes": {
+      "0": 3525,
+      "1": 553,
+      "2": 370,
+      "3": 552
+    },
+    "n_unanimous_issues": 552,
+    "n_majority_issues": 922,
+    "n_disputed": 923,
+    "n_union_flagged": 1475,
+    "unanimous_rate": 0.1104,
+    "union_rate": 0.295
+  }
+}

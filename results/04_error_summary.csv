@@ -1,0 +1,9 @@
+task,binary,accuracy,f1_macro,f1_biased,n_evaluated
+cognitive_bias,True,0.5456,0.5284,0.4382,5000
+fake_news,True,0.5242,0.5043,0.4048,5000
+gender_bias,True,0.5452,0.5064,0.6448,5000
+hate_speech,True,0.5834,0.5049,0.702,5000
+linguistic_bias,True,0.5726,0.5524,0.4575,5000
+political_bias,True,0.6856,0.6856,0.6895,5000
+racial_bias,True,0.4408,0.3492,0.5934,5000
+text_level_bias,True,0.622,0.5935,0.7011,5000

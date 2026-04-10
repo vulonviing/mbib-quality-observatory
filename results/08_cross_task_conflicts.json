@@ -1,0 +1,234 @@
+{
+  "per_pair": [
+    {
+      "task_a": "cognitive_bias",
+      "task_b": "fake_news",
+      "n_shared": 5230,
+      "n_conflicts": 2,
+      "conflict_rate": 0.0004,
+      "examples": [
+        {
+          "text": "On running a civil and polite campaign",
+          "label_cognitive_bias": 0,
+          "label_fake_news": 1
+        },
+        {
+          "text": "On support for gay marriage",
+          "label_cognitive_bias": 1,
+          "label_fake_news": 0
+        }
+      ]
+    },
+    {
+      "task_a": "cognitive_bias",
+      "task_b": "political_bias",
+      "n_shared": 1,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "fake_news",
+      "task_b": "gender_bias",
+      "n_shared": 1,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "fake_news",
+      "task_b": "political_bias",
+      "n_shared": 1,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "gender_bias",
+      "task_b": "hate_speech",
+      "n_shared": 6815,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "gender_bias",
+      "task_b": "linguistic_bias",
+      "n_shared": 8574,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "gender_bias",
+      "task_b": "racial_bias",
+      "n_shared": 7056,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "gender_bias",
+      "task_b": "text_level_bias",
+      "n_shared": 1,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "hate_speech",
+      "task_b": "linguistic_bias",
+      "n_shared": 6414,
+      "n_conflicts": 1,
+      "conflict_rate": 0.0002,
+      "examples": [
+        {
+          "text": "Reuters",
+          "label_hate_speech": 0,
+          "label_linguistic_bias": 1
+        }
+      ]
+    },
+    {
+      "task_a": "hate_speech",
+      "task_b": "political_bias",
+      "n_shared": 8,
+      "n_conflicts": 7,
+      "conflict_rate": 0.875,
+      "examples": [
+        {
+          "text": "Race",
+          "label_hate_speech": 0,
+          "label_political_bias": 1
+        },
+        {
+          "text": "sigh",
+          "label_hate_speech": 0,
+          "label_political_bias": 1
+        },
+        {
+          "text": "Keep digging",
+          "label_hate_speech": 0,
+          "label_political_bias": 1
+        },
+        {
+          "text": "Sorry",
+          "label_hate_speech": 0,
+          "label_political_bias": 1
+        },
+        {
+          "text": "Doubtful",
+          "label_hate_speech": 0,
+          "label_political_bias": 1
+        }
+      ]
+    },
+    {
+      "task_a": "hate_speech",
+      "task_b": "racial_bias",
+      "n_shared": 4895,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "hate_speech",
+      "task_b": "text_level_bias",
+      "n_shared": 31,
+      "n_conflicts": 7,
+      "conflict_rate": 0.2258,
+      "examples": [
+        {
+          "text": "Gotta catch em all",
+          "label_hate_speech": 0,
+          "label_text_level_bias": 1
+        },
+        {
+          "text": "dumb",
+          "label_hate_speech": 1,
+          "label_text_level_bias": 0
+        },
+        {
+          "text": "You mad",
+          "label_hate_speech": 1,
+          "label_text_level_bias": 0
+        },
+        {
+          "text": "Dumb",
+          "label_hate_speech": 1,
+          "label_text_level_bias": 0
+        },
+        {
+          "text": "shut up",
+          "label_hate_speech": 1,
+          "label_text_level_bias": 0
+        }
+      ]
+    },
+    {
+      "task_a": "linguistic_bias",
+      "task_b": "racial_bias",
+      "n_shared": 8940,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    },
+    {
+      "task_a": "political_bias",
+      "task_b": "text_level_bias",
+      "n_shared": 6,
+      "n_conflicts": 5,
+      "conflict_rate": 0.8333,
+      "examples": [
+        {
+          "text": "Ouch",
+          "label_political_bias": 1,
+          "label_text_level_bias": 0
+        },
+        {
+          "text": "And",
+          "label_political_bias": 1,
+          "label_text_level_bias": 0
+        },
+        {
+          "text": "Is this true",
+          "label_political_bias": 1,
+          "label_text_level_bias": 0
+        },
+        {
+          "text": "Definitely",
+          "label_political_bias": 1,
+          "label_text_level_bias": 0
+        },
+        {
+          "text": "Thank you",
+          "label_political_bias": 1,
+          "label_text_level_bias": 0
+        }
+      ]
+    },
+    {
+      "task_a": "racial_bias",
+      "task_b": "text_level_bias",
+      "n_shared": 1,
+      "n_conflicts": 0,
+      "conflict_rate": 0.0,
+      "examples": []
+    }
+  ],
+  "per_task_conflict_membership": {
+    "cognitive_bias": 2,
+    "fake_news": 2,
+    "gender_bias": 0,
+    "hate_speech": 15,
+    "linguistic_bias": 1,
+    "political_bias": 11,
+    "racial_bias": 0,
+    "text_level_bias": 12
+  },
+  "totals": {
+    "n_pairs_examined": 15,
+    "n_pairs_with_conflicts": 5,
+    "total_conflict_rows_unique_per_task_sum": 43
+  }
+}

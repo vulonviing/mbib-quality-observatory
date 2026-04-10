@@ -1,0 +1,1490 @@
+{
+  "cognitive_bias": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.5456,
+    "f1_macro": 0.5284,
+    "f1_biased": 0.4382,
+    "report": {
+      "0": {
+        "precision": 0.5320623916811091,
+        "recall": 0.7385725741780272,
+        "f1-score": 0.6185359301544661,
+        "support": 2494.0
+      },
+      "1": {
+        "precision": 0.576072821846554,
+        "recall": 0.35355147645650437,
+        "f1-score": 0.4381800197823937,
+        "support": 2506.0
+      },
+      "accuracy": 0.5456,
+      "macro avg": {
+        "precision": 0.5540676067638315,
+        "recall": 0.5460620253172658,
+        "f1-score": 0.5283579749684298,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.55412041928003,
+        "recall": 0.5456,
+        "f1-score": 0.5281415478759833,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "Says Barack Obama began his presidency going on a worldwide apology tour",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Were making more than ever off oil and gas right now but its no secret that oil production in Texas peaked in the 1970s",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Marco Rubio voted against funding health clinics that provide critical care during this public health emergency Zika",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "One of the main functions of the Department of Homeland Securitys SAVE database is checking voter registration citizenship status",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Says Russ Feingold wanted to get money out of politics Now hes profiting from that same dark money",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "By releasing only basic tax information former U S Congressman Nathan Deal is hiding more than hes disclosed about his business dealing with the state",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "The presence of gorillas calls into question the concept of evolution",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Medicare officials have treated Humana and AARP inconsistently on how they can communicate with seniors",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Under Obama the national debt has been reduced every year for the last five years",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Says the D C citycouncilpasseda lawbanninglethalrat trapping",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "On Rob Portmans watch as Bushs trade czar our deficit with China exploded and as Bushs budget chief Portman oversaw a spending spree that doubled the deficit",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Says Donald Trump was forced to file for bankruptcy not once not twice four times",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "President Obama gave Egypts Muslim Brotherhood one and a half billion dollars",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Says her representation of an ex boyfriend who was then my friend in a family law case is something that lawyers do on a regular basis",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "We import more oil today than ever before",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "The Doherty Campaign unlike the Cicilline Campaign is funded mostly by individual donors not the big PACs that Cicilline relies on",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "The centerpiece of Senator McCain s education policy is to increase the voucher program in D C by 2 000 slots",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Says that Republicans bragged about how every bill was going to be paid for right from the beginning and that the first vote the repeal of health care reform violated that rule",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "New food safety legislation will regulate backyard gardening",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "When one person sneezes it goes all the way through the aircraft",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Say Texas U S Reps Eddie Bernice Johnson and Sheila Jackson Lee are among open Socialists in Congress",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "I made a bunch of these promises during the campaign Weve got about 60 percent done in three years",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "If you care about the environment weve got record funding",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Wisconsins state budget is almost twice as large per person as the state budget of Texas and even after billions in tax cuts Wisconsins working families and businesses remain subject to a heavy tax burden",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Rick Perry thinks injecting 11 and 12 year old girls with a controversial drug the HPV vaccine without a parents consent is a good idea",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Well you know the Teamsters wanted to drill in Alaska I voted against drilling in Alaska So it s not like I m a slam dunk on every issue",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Says the first word spoken from the moon was Houston",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "New energy standards will take away our freedom of choice and selection in the light bulbs we have in our homes",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Rhode Island has a very generous unemployment compensation rate compared to most other states",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Only one out of five of the so called Syrian refugees who went into Europe were actually Syrian",
+        "label": 0,
+        "pred": 1
+      }
+    ]
+  },
+  "fake_news": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.5242,
+    "f1_macro": 0.5043,
+    "f1_biased": 0.4048,
+    "report": {
+      "0": {
+        "precision": 0.5166809238665526,
+        "recall": 0.7259615384615384,
+        "f1-score": 0.6036981509245377,
+        "support": 2496.0
+      },
+      "1": {
+        "precision": 0.5418620227729404,
+        "recall": 0.3230830670926518,
+        "f1-score": 0.40480360270202653,
+        "support": 2504.0
+      },
+      "accuracy": 0.5242,
+      "macro avg": {
+        "precision": 0.5292714733197466,
+        "recall": 0.5245223027770951,
+        "f1-score": 0.5042508768132821,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.5292916181988716,
+        "recall": 0.5242,
+        "f1-score": 0.5040917611747041,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "Says Hillary Clinton believes that all abortions should be legal even on the due date of that unborn child",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "SydneySiege Latest video of hostages escaping",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "There are no verses in the Quran about Me wanting anyone to hold hostages in a chocolate shop in Sydney you terrorist fucks",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Barack Obama is more to the left of the announced Socialist in the United States Senate",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Attorney General Eric Holder is involved in the dismissal of the criminal charges against the New Black Panther Party for voter intimidation",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Drinking champagne could help prevent Alzheimers and other forms of dementia",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Birth control pioneer Margaret Sanger believed that people like me should be eliminated",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Charlie Hebdo killers tell police We are ready to die as martyrs",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "BREAKING Authorities confirm last words from germanwings 4U9525 A320 distress call were emergency emergency",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Under Tom Barretts leadership violent crime in Milwaukee has decreased by over 20 to its lowest levels in more than 20 years",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Says his parents came to America following Fidel Castros takeover of Cuba",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "In New York City an entry level janitor gets paid twice as much as an entry level teacher",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "If religion any religion is off limits for open debate we are in a very dangerous situation Freedomofexpression CharlieHebdo",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Heroin and prescription opioids are the number one cause of accidental or preventable death in Wisconsin",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "We have invested record funding in protecting our environment",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Our tax code is 80 000 pages",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Says Maggie Hassan is the only female governor in the country",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Hedge fund managers pay less in taxes than nurses and truck drivers",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "In fact 85 percent of Oregonians voted in 2008",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "We didnt go out asking people to join the stand your ground task force",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "After how hard you work and how much you pay in taxes New York City ends up getting the money Im Chris Jacobs I think its time we have someone in Albany thats making sure our region gets our fair share",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "BREAKING 148passengers were on board GermanWings Airbus A320 which has crashed in D southern French Alps May protect them AMEEN",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Says most Texas schools spend 45 out of 180 school days in mandated testing",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Metro on whether it could use bond money for restoration",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "UPDATE One shooter possibly on the loose in Ottawa amid reports of shootings in the city",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Over half the people on disability are either anxious or their back hurts",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Police in St Louis County say an officer shot and critically wounded a suspect early this morning near Ferguson",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Harambe received 15 000 votes in the presidential election",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Fast and Furious began under the Bush administration",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Our numbers are going up at the airport",
+        "label": 1,
+        "pred": 0
+      }
+    ]
+  },
+  "gender_bias": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.5452,
+    "f1_macro": 0.5064,
+    "f1_biased": 0.6448,
+    "report": {
+      "0": {
+        "precision": 0.5958595859585959,
+        "recall": 0.26618415761962205,
+        "f1-score": 0.367982212340189,
+        "support": 2487.0
+      },
+      "1": {
+        "precision": 0.5307276934944716,
+        "recall": 0.8213290887385595,
+        "f1-score": 0.6447985004686035,
+        "support": 2513.0
+      },
+      "accuracy": 0.5452,
+      "macro avg": {
+        "precision": 0.5632936397265338,
+        "recall": 0.5437566231790908,
+        "f1-score": 0.5063903564043963,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.5631242968061271,
+        "recall": 0.5452,
+        "f1-score": 0.5071100787535302,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "I cannot tolerate the thought of having to listen to Hillary s horrible cackle for 8 years",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "btw guys I m an admin of the OpenBSD facebook group So you know COLLUSION",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "It s pretty sad how committed sexists are to their own denial",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Katie and Nikki nice from afar but far from nice MKR",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Possible kickstarter award I carry you to glory in 2v2 arenas",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "CA works to define their new government A meritocracy Yes of course How perfect A lone voice in the back Not actually a thing",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "i do the same when i smell the food my wife is cooking for us",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Nah mate don t care what they give me as long as it s free mkr happycampers",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "that actually happens to a lot of babies my mom is a labor and delivery nurse",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "mkr it should have been Kat and Andre flogs",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "MENTION4289 MENTION4529 MENTION3662 ok dont i think the tagline for this match should be boobs and blood if there is any",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "jews are greedy teachers are pedophiles blacks are thugs actors are sexual harassers whites are devils mexicans are lazy yeah this is what your generalizing says",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "MENTION2601 THAT WAS AMAZING I LOVE YOU",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "MENTION29 u may yes there are times when you feel judges is acting 2 tough Feels lyk a scum that incl Lady judge",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "poor blacks dont kill any more than poor whites but more black people are poor",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "the girl is claire from blade dance and the dude in the bottom pic is some guy from one piece",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Food Beast Maximus Man Vodka for Maximus Man Throats for all the complaining about for",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "my wife is also a nurse could that effect her",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "I fucking love Ash hahaha MKR",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "my girlfriend is a waitress in europe she gets paid an hour tips",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "lol the sentiment that jews are greedy or immoral goes back way longer than that antisemitism is after all the oldest hatred",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "MENTION4024 but thanks for the uninformed rant I don t see enough of those every day",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Grummz realized that no one would pat him on the back for not being an asshole but GG would worship him for joining MENTION668 MENTION3054",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "MENTION1916 MENTION4637 oh darn you can t shoot",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "my girlfriend is cooking prawn salad with noodles and honey dressing as we speak and afterwards were probably going to watch deadpool amp",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "because being gay is sinful have you read your bible no sexually immoral will enter the kingdom of heaven that includes straight people too",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Men want their sexual experiences to end with intercourse",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "MENTION4104 oh those were for reasons not necessarily with tonight in mind",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "2 the girl is the psych ward nurse",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "It s pretty telling that in our beloved patriarchy the worst way to insult a woman is you do sexual things on your own terms",
+        "label": 0,
+        "pred": 1
+      }
+    ]
+  },
+  "hate_speech": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.5834,
+    "f1_macro": 0.5049,
+    "f1_biased": 0.702,
+    "report": {
+      "0": {
+        "precision": 0.904296875,
+        "recall": 0.1854225070084101,
+        "f1-score": 0.3077434363575939,
+        "support": 2497.0
+      },
+      "1": {
+        "precision": 0.5467914438502673,
+        "recall": 0.9804234918098282,
+        "f1-score": 0.7020454870547848,
+        "support": 2503.0
+      },
+      "accuracy": 0.5834,
+      "macro avg": {
+        "precision": 0.7255441594251337,
+        "recall": 0.5829229994091192,
+        "f1-score": 0.5048944617061893,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.7253296561664437,
+        "recall": 0.5834,
+        "f1-score": 0.5051310429366076,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "You re trash talking again and making claims designed to intimidate liberal minded people It s a sign of dementia moral corruption and the maturity of a 10 year old",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "The most likely scenario is that he has found a source of support other then the Church in retirement and can now return to giving it the bird in a newsworthy manner I cannot imagine his peace is disturbed in any way That would require a properly formed conscience recognition of the competent authority and an ego somewhat shorter than the Eiffel Tower",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "allie how s about some kudos for our President",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Gorsuch promises independence from Trump He s a republican he s lying",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "I really don t care as to who the CBC chooses to read the news I don t watch CBC news too partisan Most of the time it seems like an extension of the Liberal party Time to stop funding the CBC This is one trough that has got to go",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Do you lie all the time",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "I for one will not be curious nor even set foot in Whole Foods I assume they primarily sell organic stuff Organic is the bestest rip off on consumers since snake oil But the suckers pay the higher prices and imagine that they are better for it From the business perspective it is a great market differentiator",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Even more winning from the dolt 45 administration I can t take it",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "You can feel anyway you want Did he apply for citizenship Unknown He was a 19 year old kid barely out of high school when he committed his crime Had his parents both become citizens while he was a minor he wouldn t have to even apply he d automatically become a citizen That apparently didn t happen At the time he became an adult it was not that much of an issue for Cubans to become citizens since they had permanent residency and no one was deported as stated above He broke the law and was subject to deportation But he was still a legal resident The rules when he went in was he would be subject to deportation but never deported The rules changed on him Now his crime has been pardoned He is in a different legal realm that 99 of other permanent residents who broke the law He has been subject to the consequences of his actions by serving his sentence and legally released by a judge He has been pardoned by the governor",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "White check Male check Religious conservative check Pro life during the first three trimesters check Less concerned about life thereafter check Loves corporate spending on elections check The perfect choice Conservatives rejoice",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Well they ll certainly be getting it wrong if they plan on charging 10 a gram for it That works out to about 280 290 an ounce At that price they won t be undercutting anyone and certainly won t be putting the black market out of business They could sell it for half that and still make good money",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Why don t you ask your local MP The current government has access to all the documentation even the stuff Harper did Plus any amendments since the current government took over and signed off on the deal",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "my birthday is on October 26 oh yeah my birthdate my name is Deonte Lamar Merritt any call by my sit name Mr Merritt amazing birthdays Scorpicos I guess rule lol",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Keep in mind most of these hard working J 1 students grew up in socialist liberal countries",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "With the failed snowboard instructor and drama teacher ustin in charge it s like stealing candies from a kid This wouldn t have happened under Prime Minister Stephen J Harper",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Nicely done you ve illustrated exactly what Ms McLaren is talking about You may have missed in the article where that fine fella David Duke said the same about our PM because the word tolerance came out of his mouth The kind of tolerance that allowed tens of thousands of Syrian refugees to come in and as yet no problems except for the refugees themselves It s funny how the people who are perpetually scared use the term David Duke a man like Trump who lives in fear of his neighbour if he doesn t look like him",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "You could pay for the rail with the taxes and stop charging more for property taxes which cause the landlords to raise their rents which causes more homeless What are you waiting for Do it",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Being good at working with others is indicated by the amendments We need that Hillary Clinton has no major legislative or diplomatic successes to her name",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "The Trump administration is considering a proposal to mobilize as many as 100 000 National Guard troops to round up unauthorized immigrants including millions living nowhere near the Mexico border The Exodous to the Canadian border begins Trudeau invited them remember",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Well played Mr Putin Rattle some sabers in public so Trump can provide a manly response and pull his approval ratings out of the toilet You ve invested so much in getting him into office might as well keep him there",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "To find common ground the issues of pipelines and aboriginal rights should be separated One is riding in on the back of the other The way it s being presented is that if you oppose the pipeline then you must also be a supporter of expanding aboriginal rights They are two very different things",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Dog bites man again",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Defending free speech is defending speech one does not appreciate hearing ignorance in this instance is good Tolerance of intolerance will eventually get tolerance defeated and disenfranchised so I support the voice of intolerance but will fight power to the intolerant That said further looks at more pictures of the Charlottsville incidents I could not help but notice the cops indifference to violence against counterprotesters and active defense backs to the white supremacists against unarmed people of color When the cops stand down and let schoolteachers get gang beaten by cowards and bust others for standing in the street something is wrong",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Mother nature has been doing this for millions of years Quit crying global warming Just another Cause looking for money And it does create jobs Reaganomics",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Is your criticism that he said no strings attached Because that s a stretch to say JRemington is lying over a 10 year plan to pay Or is your criticism because he said expecting the taxpayers to help pay the difference Isn t this bond expecting taxpayers to help I m lost here why his comment provoked claims of lying or fake news or hyperbole even",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Ahhh good ol kathleen wynne What a disaster Start praying that the rest of Canada doesn t follow suit under Jr although it doesnt look good Wake up Canada",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Your family is no match for the United States Marines How many Nimitz class aircraft carriers does your family have Time to bury the hatchet or whatever it is that your family is armed with I think a few days at Disney world will change your opinions",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "f you check the numbers dad there are more acts of terrorism done in the name of Christianity than there is in the name of Islam And factually that s the truth That s not true Your son even met one that traveled to Parliament to murder people They kill and maim people everyday in Countries that use Islam as law and the slavery of women in burkas is fascism at its highest level Add further the word Islam in Arabic means submission",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "The claim is that Trump is a none which refers to someone who religiously self identifies as atheist agnostic or nothing in particular Trump self identifies as Christian as Presbyterian and he was confirmed at First Presbyterian in 1959 He has never repudiated such self identification Thus he is not a none Whether he has a well thought out theology or attends church regularly are separate questions",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "John Podesta helped a lot but the head of the DNC and the woman who got fired from CNN for giving out the questions were part of the problem too Clinton was so used to knowing and participating in how the sausage of politics is made and that she had been so closely involved with for over 30 years that she didn t think any of that was a big deal for someone like her Bill s multiple bimbos Filegate the White House transport office the theft of property from the Whitehouse the juvenile antics about gluing drawers and prying W s off keyboards they had gotten away with all of that and more Then there were the arrogant factors about Benghazi 30 000 e mails negligence with classified documents I think that it was just too raw when it actually got added together in November except for the very faithful Why else the abysmal turnout from Blacks and Hispanics Why didn t the Obama voters come out for her What happened to the Independents",
+        "label": 0,
+        "pred": 1
+      }
+    ]
+  },
+  "linguistic_bias": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.5726,
+    "f1_macro": 0.5524,
+    "f1_biased": 0.4575,
+    "report": {
+      "0": {
+        "precision": 0.5572280602101676,
+        "recall": 0.7724409448818897,
+        "f1-score": 0.6474179178353408,
+        "support": 2540.0
+      },
+      "1": {
+        "precision": 0.6091954022988506,
+        "recall": 0.366260162601626,
+        "f1-score": 0.4574765168824575,
+        "support": 2460.0
+      },
+      "accuracy": 0.5726,
+      "macro avg": {
+        "precision": 0.5832117312545091,
+        "recall": 0.5693505537417579,
+        "f1-score": 0.5524472173588991,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.5827959925177997,
+        "recall": 0.5726,
+        "f1-score": 0.5539667485665223,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "in 1974 a massive and violent anti ahmadiyya movement was instigated by the islamist group jamaat i islami resulting in many casualties of ahmadiyya muslim community members and destruction to ahmadiyya property",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "the president of kmm is ram kumar bhardwaj grandson of freedom fighter rudra dutt bhardwaj",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "he received dharma transmission from seung sahn in 1994 he also holds a ph d in psychology and is currently a licensed psychologist in the state of kentucky",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "judy carne 76 actress and comedienne rowan martin s laugh in",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "catholics on the other hand while accepting the validity of adventist baptism in view of their trinitatian confession take offense to frequent reference to the protestant reformers and to protestant historians by adventist evangelists",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "cheating scandals rocked the academy again in 1967 1972 1984 2004 and 2007 following each of these events the academy thoroughly examined the etiology of the mass cheating particularly instructor procedures that made these honor code infractions even possible much less attractive to that many cadets",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "the provisional irish republican army pira are a paramilitary group which has attempted through violence to achieve two goals",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "the monastic reform movement that restored the benedictine rule to england s undisciplined monastic communities peaked during the era of dunstan thelwold and oswald historians continue to debate the extent and significance of this movement",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "gracie fields real name grace stansfield actress singer and comedienne",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "houseguests janelle pierzina and daniele donato currently hold the record for most power of veto wins in a single season with five wins each",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "president trump has a bilateral meeting with israeli prime minister benjamin netanyahu to discuss a possible future peace deal between the israelis and palestinians including iranian aggression in the middle east region",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "HEALTH COVERAGE GIVEN TO EMPLOYEES DOMESTIC PARTNERS The city of Fremont has extended domestic partner medical coverage to three city unions The action affecting 266 current city employees marks the last step in providing the benefit to nearly all of the city s union employees The city hoped expanded coverage would prove a lure for potential and current employees while not costing the city any additional money said Assistant City Manager Lynn Macy We just want to make sure that we are competitive in the marketplace Macy said No employees currently use the benefit but several job applicants have inquired about it she said Prior to Tuesday s city council action 598 city employees were eligible This brings in firefighters engineers technicians and management employees The city is able to offer the benefit through the Public Employees Retirement System which requires people to register their domestic partners with the secretary of state s office",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "duke s undergraduate students are a very active social group for such a prestigious university",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "llovizna was a popular 1997 telenovela from venezuela starring scarlet ortiz and luis fernandez",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "fortunately a patch was released in order to update the game to version 1 1 0 and restores the lighting and shader effects of the game",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Lawyers Say DNA Clears Ex Va Death Row Inmate State Defends Testing by Forensic Lab New DNA tests conclusively prove the innocence of former Virginia death row inmate Earl Washington Jr and reveal serious errors by the state s forensic laboratory Washington s attorneys said yesterday Washington who spent 17 years in prison including more than nine on death row was pardoned in 2000 in the 1982 rape and murder of a young Culpeper woman Although forensic tests cast doubt on his guilt and led to his pardon a prosecutor has said he remains a suspect in the case Washington s attorneys said results of the new tests which they plan to file today in federal court in Charlottesville show that the evidence that would have cleared Washington and convicted another man has been in the state s custody for years but was misinterpreted by Virginia forensic scientists The powers that be in Virginia have refused to say Earl is factually innocent and Earl continues to live with that cloud over him said Peter Neufeld one of Washington s attorneys We need to lift up the stone on what s wrong with Virginia s system of capital justice and to show everybody how easy it is to send a factually innocent man to death row Paul B Ferrara director of Virginia s Division of Forensic Science said yesterday that he will review the new report and data but that he is fully confident in the accuracy of the work performed in the case A spokeswoman for Virginia Attorney General Jerry W Kilgore R said she could not comment because an investigation is ongoing A special prosecutor leading that investigation also declined to comment",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "while they firmly state that no physical harm has ever come to any sealers or whalers they consider the equipment used in illegal hunting on the other hand to be fair game",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "it added that metropolitan cities were the location of many of these due to growing kurdish immigration to these cities from the east",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "despite his talent rosengard was elminated in the season s fifth episode",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "one of them set out to bring about major reforms in the liturgy and practices of the church but failed",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Smoke bans may save teens from tobacco BOSTON A Massachusetts study suggests that restaurant smoking bans may play a big role in persuading teens not to become smokers Youths who lived in towns with strict bans were 40 percent less likely to become regular smokers than those in communities with no bans or weak ones the researchers reported in the May issue of the Archives of Pediatrics Adolescent Medicine The findings back up the idea that smoking bans discourage tobacco use in teens by sending the message that smoking is frowned upon in the community as well as simply by reducing their exposure to smokers in public places said Dr Michael Siegel of Boston University School of Public Health and the study s lead author When kids grow up in an environment where they don t see smoking they are going to think it s not socially acceptable he said If they perceive a lot of other people are smoking they think it s the norm Siegel and his colleagues tracked 2 791 children between the ages 12 to 17 who lived throughout Massachusetts There were no statewide restrictions when the study began in 2001 but about 100 cities and towns had enacted a hodgepodge of laws restricting smoking in workplaces bars or restaurants Associated Press",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "by contrast e fuller torrey believed that ezra was coddled by winfred overholser the superintendent of st elizabeths",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "iron iii oxide also known as ferric oxide hematite red iron oxide synthetic maghemite colcothar or simply rust is one of several oxide compounds of iron and is most notable for its ferromagnetic properties",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "sidney verba 1932 is an american academic a librarian and library administrator",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "lightning strikes during the eruption of the huge galunggung volcano west java in 1982",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "bambaataa and artists like juan atkins group cybotron planet patrol jonzun crew amos larkins ii also known as leon green mcb among other names and newcleus went on to influence the genres of techno ghettotech and drum and bass",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "how to talk dirty and influence people is an autobiography by lenny bruce the scathing social satirist and comedian who died in 1966 at age 40 of a morphine overdose",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "the minsk group has been criticised for its inefficacy both by the former president of azerbaijan heydar aliyev and the current president ilham aliyev",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "he was founder or president of various important labour unions of north bihar",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "FLORIDA ADOPTS GUN SAFETY LAW LEGISLATORS ADJOURN SPECIAL SESSION ONE DAY EARLY Florida Tuesday became the first state in the nation to impose criminal penalties against adults who leave loaded guns within the reach of children Its passage is a good first step said Gov Bob Martinez who became a national media figure with his sudden endorsement of the bill The next step is for all gun owners to show greater awareness After adopting the gun safety law the Legislature adjourned a three day special session early Martinez had called the special session to persuade lawmakers to approve a 2 4 billion expansion of Florida s Turnpike The Legislature had failed to pass the turnpike bill in the regular session that ended June 2 and again deadlocked this week The Legislature in regular session also considered the gun safety bill but it died in the Senate Within days after the June 2 adjournment a series of accidental shootings in Florida left three children dead and four wounded I wish there had been no need for a gun bill Martinez said Tuesday Then no child would have been injured and no child would have been killed The emotional gun safety bill focused national attention on the Legislature This is a tremendous breakthrough It has nationwide significance said Bernard Horn lobbyist for Handgun Control Inc a Washington based advocacy group He said the organization plans to use the Florida bill as a model for other states",
+        "label": 1,
+        "pred": 0
+      }
+    ]
+  },
+  "political_bias": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.6856,
+    "f1_macro": 0.6856,
+    "f1_biased": 0.6895,
+    "report": {
+      "0": {
+        "precision": 0.6872192731727236,
+        "recall": 0.6761751707513057,
+        "f1-score": 0.6816524908869988,
+        "support": 2489.0
+      },
+      "1": {
+        "precision": 0.6840454723637789,
+        "recall": 0.694942254082039,
+        "f1-score": 0.689450809956539,
+        "support": 2511.0
+      },
+      "accuracy": 0.6856,
+      "macro avg": {
+        "precision": 0.6856323727682512,
+        "recall": 0.6855587124166724,
+        "f1-score": 0.6855516504217689,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.6856253904064715,
+        "recall": 0.6856,
+        "f1-score": 0.6855688067237219,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "I am the daughter of an immigrant amp a daughter of the American Revolution Our nation s diversity is our greatest strength DemsInPhilly",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "She went on to say it was one thousand times worse that what Al Franken has done",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Kelly responded to this saying You know Mr Speaker I m not fascinated by sex but I am fascinated by the protection of women and understanding what we re getting in the Oval Office and I think the American voters would like to know",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "The growth has been accompanied by a rash of crimes targeting Muslims including an arson that destroyed a mosque in Victoria Texas just hours after the Trump administration announced an executive order suspending travel from some predominantly Muslim countries SPLC said in a statement",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "To read rest of article visit FoxNews",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "But that s only the start of the rabbit hole when it comes to the blurring of the lines between advertising and editorial content on Facebook Traditionally media companies have worked to separate advertisements from journalistic writing and to properly label advertorial content But in the world of Facebook these outlets don t always even have control over how posts appear to readers",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "After the article was published Chelsea Clinton tweeted It s high time the media amp everyone leave Barron Trump alone amp let him have the private childhood he deserves",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "He added The FBI s decision to reopen their criminal investigation into Hillary Clinton s secret email server just eleven days before the election shows how serious this discovery must be",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "BREAKING Russia used Pokemon Go to interfere in 2016 election report pic twitter com MntegrydCG",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "What makes matters worse is he was giving me tips about putting He s all I think your right hand is a little too firm Bill you re a comedian not a golfer He took money from me I paid him 5 Basically the whole visit was a disaster",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Fox News reports",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Welcome to America If you want to immigrate here and live here then follow our laws and rules When in Rome Do as the Romans Do You are in our country respect the laws here or go back to your original country This an example of what is totally wrong with this country now Everyone who comes here wants America to accommodate them and expect us to change Not happening another added",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Surveys US government and UN suggest one in five American women are the victim of rape or attempted rape and a staggering 83 of girls suffer sexual harassment at school",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "The reviewer Owen Gleiberman suggested that the film could spur a dramatic reevaluation of the Liberal Lion of the Senate",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Gutfeld on Clinton Sexism Hillary Looks Out for Only Herself",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Yes and it has probably made a lot of people more likely to vote Republican next time Mark Lilla can explain why",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "At the time then U S President Obama took a cautious approach to the demonstrations in Iran warning that the administration should not be seen as meddling in Iranian affairs",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Ever since a 2015 poll revealed that a certain slice of Americana supported bombing Agrabah the fictional city Disney s Aladdin calls home it s been interesting to consider what other fictional countries have actually messed with the United States and totally gotten a pass Agrabah didn t actually damage its relations with the U S presumably because the U S either doesn t exist yet in that world or because they don t have oil",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "JENKINS It s interesting Mark So is it your sense then that this has become political It appears if you look at Twitter and media outlets and really some stars Alyssa Milano and some others tweeting that this is unbelievable that this has now happened Comparing it in some cases as if it were the terrible story of the Boko Haram girls being kidnapped for the purposes of being terrorist s wives Is this is same thing or is this just a politicization of the story",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "According to Ashcroft it is unfair for the Clinton campaign to blame the FBI for the timing of the announcement when the campaign s stonewalling is ultimately at fault due to its lack of transparency and delays in providing information requested",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Additionally the piece says that any manmade laws and democratic institutions amount to idolatry in Arabic taghut or its plural tawaghit and should therefore be shunned by Muslims Accordingly human legislators manmade laws modern constitutions judges who rule thereby and rulers who enforce such upon others are all tawaghit whom the Muslim must disassociate from and disbelieve in it reads The article also uses this same argument as a justification for violence Hence as it is clear that the voter is a part of the taghut of democracy the power of the people and that the voters are directly involved in the decision making process by choosing delegates to represent them and their whims executively judicially and legislatively the blood of Crusader voters is even more deserving of being spilled than the blood of Crusader combatants",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "I don t know what I would tell my daughter if I were you Except to have hope To work for the future",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "You can see it almost Donald Trump and Hillary Clinton sitting just a few steps from each other onstage going at each other s throats",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "That includes when a sitting vice president says at a rally that he s ready for fisticuffs with Republican presidential nominee Donald Trump",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Authorities are still trying to find out what drove Stephen Paddock to launching the worst mass shooting in US history",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Other sites have added their own slanted commentary to Kennedy s remark frequently suggesting the conversation happened more recently In a May 2017 post frequently reshared on Facebook ConservativeFighters com gleefully and rhetorically asked Can you hear the sobs coming from liberal protesters when a left wing icon like Robert F Kennedy Jr finally admits the truth",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "The youth are happy to have real talk with us and to meet with security officials Kilani said adding that many request photos with the KASOTC officers We as Jordanians really adore the army the security forces and the king",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "In that vein an Internet meme loosed on social media nine months into Donald Trump s presidency made the claim that taxpayer expenditures on vacations golf and personal security for the president First Lady Melania Trump and their youngest son Barron had thus far averaged more than 16 million per month as compared to an average of about 1 million per month for travel by President Obama and immediate family during Obama s entire eight years in office",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Other national organizations that are getting rich on the backs on union members include Catalist which drives get out the voted efforts for Democratic candidates and Americans United for Change which echoes support for any and all things Barack Obama including the Patient Protection and Affordable Care Act and Obama s failed stimulus package",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Ayaan Hirsi Ali tells the horrifying story of a 13 year old girl in Somalia who was found guilty of adultery after reporting that she had been raped by three men Aisha Ibrahim Duhulow named after Muhammad s 9 year old wife was dragged screaming and flailing into a sports stadium in Kismayo to be stoned",
+        "label": 0,
+        "pred": 1
+      }
+    ]
+  },
+  "racial_bias": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.4408,
+    "f1_macro": 0.3492,
+    "f1_biased": 0.5934,
+    "report": {
+      "0": {
+        "precision": 0.2857142857142857,
+        "recall": 0.06431372549019608,
+        "f1-score": 0.10499359795134443,
+        "support": 2550.0
+      },
+      "1": {
+        "precision": 0.4609127880704925,
+        "recall": 0.8326530612244898,
+        "f1-score": 0.5933682373472949,
+        "support": 2450.0
+      },
+      "accuracy": 0.4408,
+      "macro avg": {
+        "precision": 0.3733135368923891,
+        "recall": 0.44848339335734294,
+        "f1-score": 0.3491809176493197,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.37156155186882706,
+        "recall": 0.4408,
+        "f1-score": 0.3442971712553602,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "my girlfriend is a nurse she gets to make her own schedules in month blocks",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "i love cooking and my wife is a frequent smoker and loves good food so hell yes id be interested",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "hey um mr soon can u um pose naked and uhh dance tos music at my wedding m m my wife is a really big fan of your muscles",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "theyre exactly like the violent jihadists they think every muslim is",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "ive never heard of any significant ammount of people say that all blacks are ugly where did you even hear this lmao",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "black people are lazy white people are smart chinese people are good at math jews are greedy fn peoples are driven by propaganda its all racism",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "thats of course based on their view that muslims are the enemies of the us some people might say china north korea or russia",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "the fact that we are not terrorists also criminals who say they are muslims are most likely just trying to framed islam",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "nice that your wife is cooking for you",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "my wife is so worried that our maid will seduce me that im not allowed home alone with her",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "clean your fucking bathroom you beta maid piece of shit your girlfriend is too busy sucking black cocks behind your back to do that",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "theres only million jews the idea that they threaten islam is nuts youre anti semitic",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "you hear it all the time when black men are killed in public first they dig up any criminal past then the getting awayself defense b s",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "and yet this clown thinks gay people are sinful",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "my cousins wife is a nurse and an anti vaxxer they just had a kid i really hope shes come to her senses",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "huh i find it shocking that a tucker carlson fan would say jews are inherently evil on average absolutely shocked",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "the mom is amazing she brought some homemade cookies over today",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "my girlfriend is a nurse",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "i mean they canr just say all jews are bad that is race realism they gotta have some dumb conspricay shit backing it up although now that i say it out loud im not so sure",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "just imagine how many innocent black people are in jail because of racist cops like this",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "you mean like how jews are overrepresented in newspapers and media by over and muslims are more likely to be criminals in austria",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "not every black or muslim is a rapist and robber you closed minded fuckface",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "i feel that saying gay people are immoral is hatred you dont for some reason",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "biases almost always cause harm tho if you think black people are lazy you probably wont hire them or accept them into a school",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "i am an attorney and my girlfriend is a nurse",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "literature girl is fking funny",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "why turtles wife is transportation secretary in trumps cabinet",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "muslims are violent tell that to the afghans killed by dutch troops in afghanistan",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "interest is factored in my wife is a nurse her course was years she received a bursary and is a non eu nurse so cost a lot i imagine",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "you sound exactly like every white middle aged mom talking about how black people are dangerous and i ts j us t r ea lit y",
+        "label": 0,
+        "pred": 1
+      }
+    ]
+  },
+  "text_level_bias": {
+    "n_evaluated": 5000,
+    "is_binary_compatible": true,
+    "accuracy": 0.622,
+    "f1_macro": 0.5935,
+    "f1_biased": 0.7011,
+    "report": {
+      "0": {
+        "precision": 0.7685025817555938,
+        "recall": 0.35521081941129673,
+        "f1-score": 0.48585418933623503,
+        "support": 2514.0
+      },
+      "1": {
+        "precision": 0.5776446065659198,
+        "recall": 0.8917940466613034,
+        "f1-score": 0.7011385199240987,
+        "support": 2486.0
+      },
+      "accuracy": 0.622,
+      "macro avg": {
+        "precision": 0.6730735941607568,
+        "recall": 0.6235024330363,
+        "f1-score": 0.5934963546301668,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.6736079964912879,
+        "recall": 0.622,
+        "f1-score": 0.5928935585045209,
+        "support": 5000.0
+      }
+    },
+    "sample_errors": [
+      {
+        "text": "So the Irish are privileged because they re white Alright let s not talk about literal history",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "I love that SRD is split between pearl clutching and Oh yeah Darqwulf obviously",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "American TV Breaking Bad  British TV Doctor Who   Yeah I think the burgers have it better on this one",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "I was explaining the difference between why it is politically correct in those idiots minds too think of white people as a lesser species",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Another example of aita being full of spineless Morons",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Im a white male and my last name is White so I ll likely be first one up for the gas chamber",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "I just finished watching the documentary Won t You Be My Neighbor and I feel that the American people have disrespected Mr Rogers as a whole I am aware that not all of Reddit is America but I m primarily speaking about the American state as its the only world view I have right now   Mr Rogers taught us to love one another in spite of differences The man so hated television that he changed it by himself through his program I feel that we as the children who grew up on his show have failed him and his memory by dividing ourselves America is so divided these days that people are faking hate crimes and it is believable to an extent I think that we as his former audience need to remember the tolerance he preached   His message of Everyone is Special is often derided as being unrralistic as if everyone is special then no one is But that isnt what Everyone is Special means It means that we are all deserving of anothers love for what makes us unique Yes there are bad people out there Im not denying that but I think we all need to take a step back and rather than fight over our differences bond over our similarities The world is a mess right now and we as humans need to band together to fix it",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Smuggies are art",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "It doesn t sound like you re unwilling to work Just that you can t find a job that isn t utter shit I ve been there man I won t work in another job where I can be replaced in a day I recommend trade school to everyone for a good career One year two semester certificate will start you in a field where you re actually important and valuable Also you re likely to get support of family gf if you say you want to go to school",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "I can t speak for everyone It s not horrible in my experience but I don t think people tie it back to disabilities It s just a weird for someone being hyperactive or weird I think retard is more of our equivalent to spastic   I think it s starting to change a bit though It s one of those words I tried to phase out of my vocabulary",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "We will rebuild India number 1 in everything",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Go back to ChapoT rkHouse",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "Are we to the point where we can just admit the liberal opposition to the Patriot Act was all for show and that they wanted this all along",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "That s what I took from this part   everyone is sad and lonely and this complaint has been telling people for 20 years what many people feel they have never heard genuinely on their own   Though it doesn t help that it s so incoherently written",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "The mainstream news doesn t delve into the history of our nation s criminals Author Kevin Ryan does From Mueller to these scat munchers to the people with the means and motive to carry out the attacks of 9 11 His book Another Nineteen is a masterpiece as is this website as a resource See link",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "You don t see that girl uploading pics of herself",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Shame on your toxic ways reddit No Netflix didn t pay me and no I never got paid to post on reddit or rather accepted to post sponsored posts But it s heart breaking to see the amount of toxicity and threats you re willing to spew at someone for using this platform as a 4 year old hobby now Say what you will we re all on here together being bored and killing time   Some of us enjoy lurking Some enjoy shitposting Others moderating And sadly some enjoy toxic harassment without reason or proof   Be better reddit   Snapshots   1 March of the Clowns archive org i imgur com UDT4naS png archive today     I am just a simple bot not a moderator of this subreddit bot subreddit r SnapshillBot contact the maintainers message compose to r SnapshillBot",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Yep My mentor at work is this 250 pound roly poly dude with questionable control of his facial hair He s married and has three kids   He s also one of the smartest nicest and most helpful people I know   Fat and ugly people get laid too",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "repugnant Islamophobia   I mean I m gay I don t want to be shot in a gay club but sure   misogyny   gussy   racism   Does he hate black people   I rate this tweet 3 10",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Romance has always been a fictional novel I thought this was common knowledge People really confuse the novel with proper history",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "get this reverse racism out of my neutral sub",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "The decision was immediately declared illegal by the US and EU",
+        "label": 1,
+        "pred": 0
+      },
+      {
+        "text": "When there is one company on the planet that refuels aircraft carrier reactors it costs however much they say it costs",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Looks like a drawing from one of those goosebump books",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Fun fact The guy who wrote the score for Black Panther also produced This Is America His name is Ludwig G ransson and he s a white guy from Sweden",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "shut up",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "DEUS VULT BROTHERS",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "lol cry harder",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "Have you posted bussy yet   Snapshots   1 This Post archive org www reddit com r prolife comments bjtjel in new york its illegal to give a lethal megalodon jp simple decide removeddit com new york its illegal to give a lethal archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label": 0,
+        "pred": 1
+      },
+      {
+        "text": "I m expecting a voltron tier uprising if Hori ever doesn t have Deku end up with Ochako in the end   Implying there won t be a huge uprising if Deku does end up with Ochako tododeku is one of the biggest ships in the fandom and tododeku fans tend to also be kiribaku fans who unironically think their ship should be canon",
+        "label": 0,
+        "pred": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.cache/
+.coverage*
+htmlcov/
+coverage/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Downloaded dataset cache
+data/processed/*.parquet
+!data/processed/.gitkeep
+
+# Local model weights and experiment artifacts
+models/
+checkpoints/
+artifacts/
+wandb/
+.huggingface/
+hf_home/
+transformers_cache/
+sentence_transformers/
+
+# Large intermediate exports that can be regenerated locally
+results/07_label_noise_with_indices.json

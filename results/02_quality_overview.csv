@@ -1,0 +1,9 @@
+task,n_total,n_classes,imbalance_ratio,mean_words,p95_words,vocab_size_sample
+cognitive_bias,7092,2,1.0,18.05,33,8835
+fake_news,8542,2,1.0,17.41,31,9240
+gender_bias,17939,2,1.0,16.24,28,9431
+hate_speech,339010,2,1.0,50.44,159,18765
+linguistic_bias,401862,2,1.0,47.98,255,24010
+political_bias,17702,2,1.0,39.19,101,16637
+racial_bias,9788,2,1.0,17.92,29,8293
+text_level_bias,9018,2,1.0,34.49,117,15519

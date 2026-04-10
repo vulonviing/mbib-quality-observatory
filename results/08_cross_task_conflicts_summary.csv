@@ -1,0 +1,16 @@
+task_a,task_b,n_shared,n_conflicts,conflict_rate
+hate_speech,political_bias,8,7,0.875
+hate_speech,text_level_bias,31,7,0.2258
+political_bias,text_level_bias,6,5,0.8333
+cognitive_bias,fake_news,5230,2,0.0004
+hate_speech,linguistic_bias,6414,1,0.0002
+cognitive_bias,political_bias,1,0,0.0
+fake_news,gender_bias,1,0,0.0
+fake_news,political_bias,1,0,0.0
+gender_bias,hate_speech,6815,0,0.0
+gender_bias,linguistic_bias,8574,0,0.0
+gender_bias,racial_bias,7056,0,0.0
+gender_bias,text_level_bias,1,0,0.0
+hate_speech,racial_bias,4895,0,0.0
+linguistic_bias,racial_bias,8940,0,0.0
+racial_bias,text_level_bias,1,0,0.0

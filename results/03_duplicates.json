@@ -1,0 +1,1329 @@
+{
+  "cognitive_bias": {
+    "n_total": 7092,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 4,
+    "exact_duplicate_rate": 0.0006,
+    "near_duplicate_pair_count_sample": 18,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.0036,
+    "threshold": 0.92,
+    "sample_pairs": [
+      {
+        "sim": 1.0,
+        "text_a": "On running a civil and polite campaign",
+        "text_b": "On running a civil and polite campaign",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "On the Cuba embargo",
+        "text_b": "On the Cuba embargo",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "On abortion",
+        "text_b": "On abortion",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9914,
+        "text_a": "Says Barack Obama is a socialist",
+        "text_b": "Says President Barack Obama is a socialist",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9808,
+        "text_a": "Newt Gingrich co sponsored a bill with Nancy Pelosi that would have given 60 million a year to a U N program supporting Chinas brutal one child policy",
+        "text_b": "Says Newt Gingrich co sponsored a bill with Nancy Pelosi that would have given 60 million a year to a U N program supporting Chinas brutal one child policy",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9783,
+        "text_a": "Social Security is indeed a Ponzi scheme",
+        "text_b": "Social Security is a Ponzi scheme",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9766,
+        "text_a": "Obamacare is the largest tax increase in the history of the world",
+        "text_b": "Obamacarerepresents the largest tax increase in the history of the world",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9761,
+        "text_a": "Martin Luther King was a Republican",
+        "text_b": "Martin Luther King Jr was a Republican",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9705,
+        "text_a": "Says Barack Obama began his presidency going on a worldwide apology tour",
+        "text_b": "Says Barack Obama began his presidency with an apology tour",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9662,
+        "text_a": "If we went back to the obesity rates that existed back in the 1980s the Medicare system over several years could save as much as a trillion dollars",
+        "text_b": "If we went back to the obesity rates that existed in 1980 that would save the Medicare system a trillion dollars",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9403,
+        "text_a": "I am the only candidate who ran in either primary who said I will not raise taxes on the middle class",
+        "text_b": "I am the only candidate who ran in either the Democratic or the Republican primary who said from the very beginning that I will not raise taxes on the middle class",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9355,
+        "text_a": "The stimulus created zero jobs",
+        "text_b": "The first round of stimulus it created zero jobs",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9341,
+        "text_a": "The United States has the highest rate of childhood poverty of almost any major country on Earth",
+        "text_b": "We have the highest rate of childhood poverty of any major country on Earth",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9338,
+        "text_a": "The top 1 10th of 1 percent today in America owns almost as much wealth as the bottom 90 percent",
+        "text_b": "The top one tenth of 1 percent now owns almost as much wealth as the bottom 90 percent",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9334,
+        "text_a": "The federal health care law is probably the biggest tax increase ever in the history of our country",
+        "text_b": "The health care law is the largest tax increase in the history of our country",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.932,
+        "text_a": "China owns about 29 percent of the U S debt",
+        "text_b": "China holds 26 percent of the U S debt",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9272,
+        "text_a": "Less than 10 percent of President Barack Obamas Cabinet members have private sector experience",
+        "text_b": "Less than 10 percent of Obamas Cabinet appointees have any experience in the private sector",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9254,
+        "text_a": "Congressman Cicilline when he was the mayor of Providence espoused a sanctuary city",
+        "text_b": "Under Mayor Cicilline Providence was a sanctuary city",
+        "label_a": 1,
+        "label_b": 1
+      }
+    ]
+  },
+  "fake_news": {
+    "n_total": 8542,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 5,
+    "exact_duplicate_rate": 0.0006,
+    "near_duplicate_pair_count_sample": 33,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.0066,
+    "threshold": 0.92,
+    "sample_pairs": [
+      {
+        "sim": 1.0,
+        "text_a": "BREAKING Germanwings crew did not send distress signal aviation official",
+        "text_b": "BREAKING Germanwings crew did not send distress signal aviation official",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "On support for gay marriage",
+        "text_b": "On support for gay marriage",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "On abortion",
+        "text_b": "On abortion",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9927,
+        "text_a": "Occupation is a CRIME from Ferguson to Palestine AntiWar Committee Chicago StandWithFerguson MikeBrown",
+        "text_b": "Occupation is a CRIME Ferguson to Palestine AntiWar Committee Chicago StandWithFerguson MikeBrown",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9914,
+        "text_a": "Says Barack Obama is a socialist",
+        "text_b": "Says President Barack Obama is a socialist",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9885,
+        "text_a": "Why was Ferguson PD still looking for the suspect 7 hours after Michael Brown had been killed",
+        "text_b": "Boom RT Why was Ferguson PD still looking for the suspect 7 hours after Michael Brown had been killed",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9827,
+        "text_a": "Ferguson police once charged a man w destruction of property for bleeding on their uniforms",
+        "text_b": "Police in Ferguson once charged a man w destruction of property for bleeding on their uniforms after they beat him",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9766,
+        "text_a": "Obamacare is the largest tax increase in the history of the world",
+        "text_b": "Obamacarerepresents the largest tax increase in the history of the world",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9761,
+        "text_a": "Martin Luther King Jr was a Republican",
+        "text_b": "Martin Luther King was a Republican",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.975,
+        "text_a": "R I P Ahmed Merabet a French police officer a Muslim the first victim of CharlieHebdo attack via",
+        "text_b": "R I P Ahmed Merabet a French Muslim Cop first victim of CharlieHebdo attack",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9737,
+        "text_a": "Were the highest taxed nation in the world",
+        "text_b": "Were the most highly taxed nation in the world",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9735,
+        "text_a": "Says Barack Obama began his presidency with an apology tour",
+        "text_b": "Barack Obama began his presidency with an apology tour",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9727,
+        "text_a": "In case of queries about Indian nationals following events in Sydney contact Dr Viond Bahade Dy Consul General at phone 61 481 453550",
+        "text_b": "In case of queries about Indian nationals following events in Sydney contact Dr Vinod Bahade Dy Consul General at phone 61 481 453550",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9699,
+        "text_a": "Update AFP Aviation official says Germanwings crew did not send a distress signal",
+        "text_b": "BREAKING Update AFP Aviation official says Germanwings crew did not send a distress signal via",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9684,
+        "text_a": "We spend twice as much per capita on health care as any other nation on Earth",
+        "text_b": "We spend almost twice as much per capita on health care as do the people of any other country",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9672,
+        "text_a": "BREAKING Armed man takes hostage in kosher grocery in Paris source",
+        "text_b": "BREAKING Armed man takes hostage in kosher grocery east of Paris",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9664,
+        "text_a": "An ISIS lonewolf has taken around 30 people hostage in a Sydney and demanded to talk to the PM according to Australian media reports",
+        "text_b": "An ISIS lonewolf has taken around 30 people hostage in a Sydney cafe and demanded to talk to the PM according to Australian media",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9608,
+        "text_a": "Germanwings crash plane lost signal at 6 800 feet flight radar shows",
+        "text_b": "ALERT Photo Germanwings crash plane lost signal at 6 800 feet flight radar shows",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9583,
+        "text_a": "BREAKING Six hostages have managed to escape from the caf in MartinPl SydneySiege 9News",
+        "text_b": "BREAKING Another four or five hostages have escaped from the caf in MartinPl SydneySiege 9News",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9566,
+        "text_a": "Banksy s response to the CharlieHebdo attack isn t by Banksy But it is striking",
+        "text_b": "Banksy s response to the Charlie Hebdo attack is striking But it isn t by Banksy",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9523,
+        "text_a": "Says Attorney General Loretta Lynch was a member of Bill Clintons defense team during the 1992 Whitewater corruption probe",
+        "text_b": "Loretta Lynch the new nominee for attorney general was a member of Bill Clintons defense team during the 1992 Whitewater corruption probe",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9471,
+        "text_a": "CharlieHebdo editor murdered today said in 2012 I prefer to die standing than to live on my knees jesuischarly",
+        "text_b": "CharlieHebdo editor assassinated today in 2012 I prefer to die standing than to live on my knees",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9461,
+        "text_a": "BREAKING Authorities confirm last words from germanwings 4U9525 A320 distress call were emergency emergency",
+        "text_b": "Update Authorities confirm last words from Germanwings A320 distress call were emergency emergency",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9403,
+        "text_a": "I am the only candidate who ran in either primary who said I will not raise taxes on the middle class",
+        "text_b": "I am the only candidate who ran in either the Democratic or the Republican primary who said from the very beginning that I will not raise taxes on the middle class",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9383,
+        "text_a": "The co pilot of the Germanwings Airbus was a convert to Islam RedNationRising",
+        "text_b": "The co pilot of the Germanwings Airbus was a convert to Islam",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9371,
+        "text_a": "BREAKING Six hostages have managed to escape from the caf in MartinPl SydneySiege 9News",
+        "text_b": "BREAKING A sixth hostage has escaped from the caf in MartinPl SydneySiege 9News",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9355,
+        "text_a": "The stimulus created zero jobs",
+        "text_b": "The first round of stimulus it created zero jobs",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9339,
+        "text_a": "Sixty four percent of Americans support the Arizona immigration law",
+        "text_b": "Sixty percent of the Hispanics support the Arizona immigration law",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9303,
+        "text_a": "Weve seen our deficits cut by two thirds",
+        "text_b": "Weve cut the deficit by two thirds",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9281,
+        "text_a": "BREAKING Reports of shots fired hostages taken in town Northeast of Paris",
+        "text_b": "BREAKING NEWS Shots Fired Hostages Taken in Town Northeast of Paris",
+        "label_a": 1,
+        "label_b": 1
+      }
+    ]
+  },
+  "gender_bias": {
+    "n_total": 17939,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 43,
+    "exact_duplicate_rate": 0.0024,
+    "near_duplicate_pair_count_sample": 58,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.0116,
+    "threshold": 0.92,
+    "sample_pairs": [
+      {
+        "sim": 1.0,
+        "text_a": "where would we be without the love of a woman",
+        "text_b": "Where would we be without the love of a woman",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 1.0,
+        "text_a": "You ve got a strong grip for a girl",
+        "text_b": "You ve got a strong grip for a girl",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "You know you re pretty smart for a girl",
+        "text_b": "You know you re pretty smart for a girl",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "jews are the synagogue of satan",
+        "text_b": "jews are the synagogue of satan",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9984,
+        "text_a": "There are many jobs in which men should be given preference over women in being hired or being promoted",
+        "text_b": "There are many jobs in which men should be given preference over women in being hired or promoted",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9954,
+        "text_a": "Lucky is the man who is the first love of a woman but luckier is the woman who is the last love of a man ALDUB85thWeeksary ALDUB",
+        "text_b": "Lucky is the man who is the first love of a woman but luckier is the woman who is the last love of a man ALDUB85thWeeksary",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9952,
+        "text_a": "Cat get onto the keyboard again MENTION4323 I m not sexist and I believe in equality",
+        "text_b": "Cat get onto the keyboard again MENTION4323 I m not sexist but I don t believe in equality",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.992,
+        "text_a": "Guys are better than women in everything It s not sexist but it s just because we are competitive as hell",
+        "text_b": "Guys are better than women in everything Not sexist but it s just because we are competitive as hell",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9901,
+        "text_a": "We can t achieve any of our goals without the participation of women and girls",
+        "text_b": "We can t achieve any of our goals without the participation of women and girls WomensDay",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9862,
+        "text_a": "I don t doubt that some women will pass te BUDS and 99 9 of seal training when the allow it",
+        "text_b": "I doubt any women will pass te BUDS and 99 9 of seal training when the allow it",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9837,
+        "text_a": "RT MENTION3062 women should never be bored There s ALWAYS some shit to clean or something to be cooked",
+        "text_b": "lmfaooo RT MENTION3062 women should never be bored There s ALWAYS some shit to clean or something to be cooked",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9835,
+        "text_a": "No man succeeds without a good parent besides him Father or mother If it is both he is twice as blessed",
+        "text_b": "No man succeeds without a good parent behind him a father or mother if it s both then he is twice as blessed",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9832,
+        "text_a": "jews are a spawn of satan",
+        "text_b": "jews are the spawns of satan",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9817,
+        "text_a": "MENTION2934 NoShaveNovember is like the opposite of the He Man Woman Haters Club GIRLS ARE ALLOWED THANK YOU",
+        "text_b": "MENTION2934 NoShaveNovember is like the He Man Woman Haters Club NO GIRLS ALLOWED THANK YOU",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9813,
+        "text_a": "Maybe she ll have cleats on MENTION579 Call me racist every time Olivia C talks in this debate I wanna slap her",
+        "text_b": "Maybe she ll have cleats on MENTION579 Call me racist call me prejudiced but every time Olivia C talks in this debate I wanna slap her",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9805,
+        "text_a": "MENTION3227 MENTION269 its a very good point I accept a man telling me what skin care and make up I should use",
+        "text_b": "MENTION3227 MENTION269 its a very good point I renege at a man telling me what skin care and make up I should use",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9783,
+        "text_a": "Oh shit RT MENTION3062 women should never be bored There s ALWAYS some shit to clean or something to be cooked",
+        "text_b": "lmfaooo RT MENTION3062 women should never be bored There s ALWAYS some shit to clean or something to be cooked",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9781,
+        "text_a": "RT MENTION3062 women should never be bored There s ALWAYS some shit to clean or something to be cooked",
+        "text_b": "Oh shit RT MENTION3062 women should never be bored There s ALWAYS some shit to clean or something to be cooked",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9771,
+        "text_a": "women should color commentate football games",
+        "text_b": "women should not color commentate football games",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9734,
+        "text_a": "my wife is a nurse",
+        "text_b": "my wife is a nurse folks",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9688,
+        "text_a": "if my friend tells me he has money riding on a women s college basketball game its intervention time",
+        "text_b": "if my friend tells me he has money riding on a college basketball game its intervention time",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9631,
+        "text_a": "Maybe she ll have cleats on MENTION579 Call me racist call me prejudiced but every time Olivia C talks in this debate I wanna slap her",
+        "text_b": "Maybe she ll have cleats on MENTION579 Call me racist call me sexist but every time Olivia C talks in this debate I wanna slap her",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9622,
+        "text_a": "There is nothing a man of good sense dreads in a wife so much as her having more sense than himself H Fielding ALDUBxDTBYSinagNiBenjie",
+        "text_b": "There is nothing a man of good sense dreads in a wife so much as her having more sense than himself Fielding ALDUB85thWeeksary ALDUB U",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9619,
+        "text_a": "Maybe she ll have cleats on MENTION579 Call me racist every time Olivia C talks in this debate I wanna slap her",
+        "text_b": "Maybe she ll have cleats on MENTION579 Call me racist call me sexist but every time Olivia C talks in this debate I wanna slap her",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9615,
+        "text_a": "Did u know ABCDEFG means A boy can do everything for a girl The Reverse GFEDCBA means Girl forget everything done and catches new boy again",
+        "text_b": "Did you know ABCDEFG Means A Boy Can Do Everything For A Girl Reverse GFEDCBA Girl Forget Everything Done n Catches New Boy Again",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9609,
+        "text_a": "women drivers are the worst",
+        "text_b": "I must say women are the worst drivers",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9602,
+        "text_a": "Women should be concerned with their duties of childrearing and housetending rather than with desires for professional and business careers",
+        "text_b": "Women should be concerned with their duties of childrearing and housetending rather than with their careers",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.958,
+        "text_a": "black people are less intelligent than every other race",
+        "text_b": "black people are less intelligent than white people",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9578,
+        "text_a": "these jews are greedy",
+        "text_b": "jews are greedy",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9556,
+        "text_a": "it s worse when I look over and it s a woman picking her nose and eating it",
+        "text_b": "it s worse when I look over and it s a person picking their nose and eating it",
+        "label_a": 1,
+        "label_b": 0
+      }
+    ]
+  },
+  "hate_speech": {
+    "n_total": 339010,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 424,
+    "exact_duplicate_rate": 0.0013,
+    "near_duplicate_pair_count_sample": 0,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.0,
+    "threshold": 0.92,
+    "sample_pairs": []
+  },
+  "linguistic_bias": {
+    "n_total": 401862,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 787,
+    "exact_duplicate_rate": 0.002,
+    "near_duplicate_pair_count_sample": 20,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.004,
+    "threshold": 0.92,
+    "sample_pairs": [
+      {
+        "sim": 0.9966,
+        "text_a": "city college s campus is on a hill overlooking harlem its impressive neo gothic campus was mostly designed by george b post and many of its buildings are landmarks",
+        "text_b": "city college s campus is on a hill overlooking harlem its neo gothic campus was mostly designed by george b post and many of its buildings are landmarks",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9959,
+        "text_a": "brooks is most affectionately remembered for his appearances on the dean martin celebrity roasts",
+        "text_b": "brooks is most affectionately remembered for his stellar appearances on the dean martin celebrity roasts",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9954,
+        "text_a": "mcmorris s campaign promises included identifying economic opportunities for the northwest region improving access to quality affordable health care and keeping our communities and nation safe",
+        "text_b": "mcmorris s campaign promises included identifying economic opportunities for the northwest region improving access to quality affordable health care and keeping local communities and the nation safe",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9951,
+        "text_a": "she spent several years at two different schools including roedean but mitra says she was eventually expelled from both of them",
+        "text_b": "she spent several years at two different schools including roedean but mitra claims she was eventually expelled from both of them",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9913,
+        "text_a": "they are currently anticipating the addition of the winter hall for science and mathematics and the adams center for the visual arts pending the currently disputed approval and completion of the maste",
+        "text_b": "they are currently anticipating the addition of the winter hall for science and mathematics and the adams center for the visual arts pending the highly unlikely approval and completion of the master p",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9896,
+        "text_a": "scientific evidence shows that exposure to secondhand tobacco smoke causes disease disability and death",
+        "text_b": "current scientific evidence shows that exposure to secondhand tobacco smoke causes death disease and disability",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9854,
+        "text_a": "many health plans do not cover mandibular advancement devices because they are a relatively new form of treatment",
+        "text_b": "unfortunately many health plans do not cover mandibular advancement devices because they are a relatively new form of treatment",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9772,
+        "text_a": "the stormfront white nationalist community is a white nationalist pride supremacist neo nazi internet forum that has been described as the internet s first major hate site",
+        "text_b": "the stormfront white nationalist community is an internet forum that has been described as the internet s first major white supremacist neo nazi hate site and the first and most popular racist website",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.977,
+        "text_a": "essay was also a salaried community manager with wikia a company run by jimmy wales who played a central role in the founding of wikipedia",
+        "text_b": "essay was also a salaried community manager with wikia a company run by jimmy wales the founder of wikipedia",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9747,
+        "text_a": "nina burleigh is a liberal american author and journalist born in chicago illinois",
+        "text_b": "nina burleigh is an american author and journalist born in chicago illinois",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9679,
+        "text_a": "in april 2016 it was revealed that labour mp for bradford west naz shah during the attacks on gaza by israel in 2014 had shared a graphic from norman finkelstein showing an image of israel s geographi",
+        "text_b": "in april 2016 it was revealed that naz shah labour mp for bradford west shared a graphic from norman finkelstein during the 2014 israelgaza conflict showing an image of israel s geographic outline sup",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9663,
+        "text_a": "with an area of 388 square kilometres 150 square miles it is by far the largest lake on the island of ireland and is the largest lake in the united kingdom among the lakes of western europe as a whole",
+        "text_b": "with an area of 388 square kilometres 150 square miles it is by far the largest lake on the island of ireland the largest to be found within the british isles generally and among the lakes of western ",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9622,
+        "text_a": "maharishi unilaterally established his own government and on october 12 2000 crowned neuroscientist tony nader raja raam vedic king the first sovereign ruler of the global country of world peace",
+        "text_b": "following repeated nlp failures at the polls maharishi unilaterally established his own government and on october 12 2000 crowned neuroscientist tony nader raja raam vedic king the first sovereign rul",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.96,
+        "text_a": "in the 1850s with improved travel the great western railway god s wonderful railway and two branches of the grand union canal villages began to grow into towns and merged into unbroken residential are",
+        "text_b": "in the 1850s with improved travel the great western railway and two branches of the grand union canal villages began to grow into towns and merged into unbroken residential areas",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9591,
+        "text_a": "it seeks to provide timely and accurate information conducts investigations research and campaigns and lobbies about country situations or individual cases",
+        "text_b": "it provides timely and accurate information conducts investigations research and campaigns and lobbies about country situations or individual cases",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9555,
+        "text_a": "lester raymond flatt born june 19 1914 died may 11 1979 was a bluegrass music ian and guitarist",
+        "text_b": "lester raymond flatt born june 19 1914 died may 11 1979 was one of the pioneers of bluegrass music",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9526,
+        "text_a": "the use of wp by the us and israel have in particular highlighted the controversy over its possible use as a chemical weapon",
+        "text_b": "the use of wp by non rogue nations such as us and israel have in particular highlighted the controversy over its possible use as a chemical weapon",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9464,
+        "text_a": "with his 101 from 60 balls with five sixes and nine fours in the 2010 icc world twenty20 against south africa on 2 may 2010 he became the third player to score a twenty20 international century after t",
+        "text_b": "with his 101 run knock comming in 60 balls with 5 big sixes and 9 fabulous fours in the 2010 icc world twenty20 against south africa on 2 may 2010 leading india s entry to the super 8 s he became the ",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9461,
+        "text_a": "the campaign s message promoted on t shirts and other things is simply and cheery vote or die",
+        "text_b": "the campaign s message promoted on t shirts and other things is vote or die",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.944,
+        "text_a": "2 and having slightly less sales but the great escape was beaten by oasis album what s the story morning glory on sales",
+        "text_b": "2 and having slightly less sales but they lost the war as the great escape was beaten by oasis album what s the story morning glory on sales",
+        "label_a": 0,
+        "label_b": 1
+      }
+    ]
+  },
+  "political_bias": {
+    "n_total": 17702,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 24,
+    "exact_duplicate_rate": 0.0014,
+    "near_duplicate_pair_count_sample": 18,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.0036,
+    "threshold": 0.92,
+    "sample_pairs": [
+      {
+        "sim": 1.0,
+        "text_a": "The Associated Press contributed to this report",
+        "text_b": "The Associated Press contributed to this report",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "The phone call placed by the teacher prompted both the police and Child Protective Services to launch investigations into the Suleiman family",
+        "text_b": "The phone call placed by the teacher prompted both the police and Child Protective Services to launch investigations into the Suleiman family",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9917,
+        "text_a": "In 2013 Barack Obama professed himself angry about inexcusable IRS behavior before he decided there was not a smidgen of IRS corruption He claimed to have learned about the IRS behavior from the media",
+        "text_b": "In 2013 Barack Obama professed himself angry about inexcusable IRS behavior before he decided there was not a smidgen of IRS corruption He claimed to have learned about the IRS behavior from the media",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9911,
+        "text_a": "Latest odds from FiveThirtyEight Clinton 71 1 Trump 28 8",
+        "text_b": "Latest odds from FiveThirtyEight Clinton 28 9 Trump 71 1",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.977,
+        "text_a": "August 19 2017",
+        "text_b": "August 15 2017",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9753,
+        "text_a": "Donald J Trump January 11 2013",
+        "text_b": "Donald J Trump January 14 2013",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9751,
+        "text_a": "Donald J Trump September 24 2017",
+        "text_b": "Donald J Trump September 20 2017",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9576,
+        "text_a": "And we ll rise Over love Over hate Through this iron sky that s fast becoming our mind Over fear and into freedom Into freedom",
+        "text_b": "From which we ll rise Over love Over hate Through this iron sky that s fast becoming our mind Over fear and into freedom",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.954,
+        "text_a": "Stephen Miller October 10 2017",
+        "text_b": "Stephen Miller October 9 2016",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9494,
+        "text_a": "To rise Over love Over hate Through this iron sky that s fast becoming our mind Over fear and into freedom",
+        "text_b": "From which we ll rise Over love Over hate Through this iron sky that s fast becoming our mind Over fear and into freedom",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9467,
+        "text_a": "Chorus x2 We were born to be together Torn apart torn apart We were born to be together Torn apart torn apart",
+        "text_b": "Chorus We were born to be together Torn apart Torn apart We were born to be together Torn apart Torn apart",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9462,
+        "text_a": "Stephen Miller October 10 2017",
+        "text_b": "Stephen Miller September 29 2017",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9428,
+        "text_a": "He added The FBI s decision to reopen their criminal investigation into Hillary Clinton s secret email server just eleven days before the election shows how serious this discovery must be",
+        "text_b": "The FBI s decision to reopen their criminal investigation into Hillary Clinton s secret email server just 11 days before the election shows how serious this discovery must be",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9424,
+        "text_a": "Pence then flew from Indianapolis to Los Angeles on Sunday which took about four hours and 45 minutes costing about 142 500",
+        "text_b": "Pence then flew from Indianapolis to Los Angeles on Sunday which took about four hours and 45 minutes costing about 142 500 The grand total about 242 500",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9409,
+        "text_a": "On April 2",
+        "text_b": "On April 1",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9407,
+        "text_a": "Budowsky was an aide to former Sen Lloyd Bentsen D Texas and Rep Bill Alexander D Ark then chief deputy majority whip of the House He holds an LL M in international financial law from the London Schoo",
+        "text_b": "Budowsky was an aide to former Sens Lloyd Bentsen and Bill Alexander then chief deputy majority whip of the House He holds an LL M degree in international financial law from the London School of Econo",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9333,
+        "text_a": "That s IT Hillary Clinton FINALLY speaks out about Harvey Weinstein and it s GARBAGE",
+        "text_b": "That s IT Hillary Clinton FINALLY speaks out about Harvey Weinstein and it s PATHETIC",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9249,
+        "text_a": "The height of white privilege is being able to ignore his white supremacy because it s of no threat to you she said Well it s a threat to me",
+        "text_b": "The height of white privilege is being able to ignore his white supremacy because it s of no threat to you Well it s a threat to me",
+        "label_a": 1,
+        "label_b": 1
+      }
+    ]
+  },
+  "racial_bias": {
+    "n_total": 9788,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 4,
+    "exact_duplicate_rate": 0.0004,
+    "near_duplicate_pair_count_sample": 32,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.0064,
+    "threshold": 0.92,
+    "sample_pairs": [
+      {
+        "sim": 0.9847,
+        "text_a": "ftfy the joke is that the father doesnt want to give his son a lot of money jews are greedy with money",
+        "text_b": "the joke is that the father doesnt want to give his son a lot of money because jews are greedy with money",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9773,
+        "text_a": "jews are the synagogue of satan",
+        "text_b": "jews are the synagogue of satan whatever the is",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9772,
+        "text_a": "jews are evil",
+        "text_b": "the jews are evil",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9707,
+        "text_a": "black people are not ugly",
+        "text_b": "black people are ugly",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9653,
+        "text_a": "black women are so ugly",
+        "text_b": "black women are so fucking ugly",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9643,
+        "text_a": "lovely more art of best girl is always appreciated",
+        "text_b": "more art of best girl is always appreciated",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9607,
+        "text_a": "the gays are confused and confusing",
+        "text_b": "the gays are confused",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9593,
+        "text_a": "being transgender is a disease",
+        "text_b": "being transgender is not a disease",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9584,
+        "text_a": "my girlfriend is a nurse",
+        "text_b": "your girlfriend is a nurse",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9561,
+        "text_a": "black women are ugly",
+        "text_b": "black women are so ugly",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9561,
+        "text_a": "im not a racists because racism is a crime and only black people are criminals",
+        "text_b": "im not racist racism is a crime and only black people are criminals",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9559,
+        "text_a": "many black girls are loud",
+        "text_b": "black girls are loud",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9482,
+        "text_a": "just out of curiosity do you believe that muslims are all terrorists",
+        "text_b": "do you think all muslims are terrorists",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9474,
+        "text_a": "are you saying black people are dangerous",
+        "text_b": "are you implying black people are dangerous",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9455,
+        "text_a": "believe jews are greedy",
+        "text_b": "jews are supposedly greedy",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.945,
+        "text_a": "do you think jews are evil",
+        "text_b": "i dont think jews are evil",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.944,
+        "text_a": "are you saying all black people are violent",
+        "text_b": "not all black people are violent",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9402,
+        "text_a": "blacks are statistically more violent than most other races",
+        "text_b": "blacks are statistically more violent than whites men especially",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9362,
+        "text_a": "me bisexuals are not confused also me im so confused",
+        "text_b": "bisexuals are not confused nah im bi and confused",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9339,
+        "text_a": "do you think that being gay is a mental disorder too",
+        "text_b": "why do you think being gay is a mental disorder",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9324,
+        "text_a": "does that mean black people are dangerous",
+        "text_b": "are you saying black people are dangerous",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9273,
+        "text_a": "being transgender is a mental disease",
+        "text_b": "transgender is a mental disease tho",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9273,
+        "text_a": "so you think all gay people are sexual predators",
+        "text_b": "but all gay people are sexual predators",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9272,
+        "text_a": "hm and i guess all black people are lazy",
+        "text_b": "black people are just lazy you",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9254,
+        "text_a": "i agree blacks are violent",
+        "text_b": "you are right blacks are not violent",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9252,
+        "text_a": "its just that sometimes jews are so greedy",
+        "text_b": "because jews are greedy",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9245,
+        "text_a": "yeah blacks are violent right or is that not the point youre making",
+        "text_b": "you are right blacks are not violent",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9241,
+        "text_a": "no but being transgender is a mental disease",
+        "text_b": "being transgender is a mental disease",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9223,
+        "text_a": "yes all muslims are terrorists",
+        "text_b": "do you think all muslims are terrorists",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.921,
+        "text_a": "jews are the synagogue of satan",
+        "text_b": "judaism is satanism synagogue of satan",
+        "label_a": 1,
+        "label_b": 1
+      }
+    ]
+  },
+  "text_level_bias": {
+    "n_total": 9018,
+    "n_sampled": 5000,
+    "exact_duplicate_count": 14,
+    "exact_duplicate_rate": 0.0016,
+    "near_duplicate_pair_count_sample": 32,
+    "near_duplicate_pair_rate_sample": 0.0,
+    "near_duplicate_rate_sample": 0.0064,
+    "threshold": 0.92,
+    "sample_pairs": [
+      {
+        "sim": 1.0,
+        "text_a": "good",
+        "text_b": "Good",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "dumb",
+        "text_b": "Dumb",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 1.0,
+        "text_a": "human trash",
+        "text_b": "Human trash",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "Nigger",
+        "text_b": "nigger",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "no",
+        "text_b": "no",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 1.0,
+        "text_a": "uwu",
+        "text_b": "uWu",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9929,
+        "text_a": "Snapshots   1 This Post archive org i redd it oi8ykf9v3wp21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it rdjlprcc79g21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9877,
+        "text_a": "Snapshots   1 This Post archive org imgur com a QfyTHkt megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org imgur com gallery kwe4dSO megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9877,
+        "text_a": "Snapshots   1 This Post archive org i redd it hcielaou43r21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it rdjlprcc79g21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.986,
+        "text_a": "Snapshots   1 This Post archive org i redd it wd2275f27ar21 png megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it rdjlprcc79g21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9856,
+        "text_a": "Snapshots   1 This Post archive org i redd it wd2275f27ar21 png megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it oi8ykf9v3wp21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9852,
+        "text_a": "Snapshots   1 This Post archive org i redd it hcielaou43r21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it oi8ykf9v3wp21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9841,
+        "text_a": "You fuckers with your conservative views and unwillingness to changed have fucked up so much The mess you ve left the world in will take decades to fix Fuck you all Fuck your racism Fuck your inabilit",
+        "text_b": "I said this before ill say it again You fuckers with your conservative views and unwillingness to changed have fucked up so much The mess you ve left the world in will take decades to fix Fuck you all",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9809,
+        "text_a": "When the dramatards obsess over something they do not let it go until it s completely torn apart You re the pitbulls of people but with less to contribute to society   Snapshots   1 This Post archive ",
+        "text_b": "When the dramatards obsess over something they do not let it go until it s completely torn apart You re the pitbulls of people but with less to contribute to society   Snapshots   1 This Post archive ",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9794,
+        "text_a": "Snapshots   1 This Post archive org i redd it wd2275f27ar21 png megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it hcielaou43r21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9785,
+        "text_a": "Your comment has been removed As of recently we have figured out that using mean words your comment contained tranny is verboten as per reddit s magical rules rules   If you would like to use your slu",
+        "text_b": "Your comment has been removed As of recently we have figured out that using mean words your comment contained tranny is verboten as per reddit s magical rules rules   If you would like to use your slu",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9701,
+        "text_a": "The only point you ll ever have is that you represent the sad fedora wearing bloated face of capitalism in the 21st century   Unfairly made famous and rich through copied ideas and appealing to kids A",
+        "text_b": "The only point you ll ever have is that you represent the sad fedora wearing bloated face of capitalism in the 21st century   Unfairly made famous and rich through copied ideas and appealing to kids A",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9688,
+        "text_a": "Snapshots   1 This Post archive org imgur com gallery kwe4dSO megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it oi8ykf9v3wp21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9668,
+        "text_a": "Hey toddulous H Thank you for your submission unfortunately it has been removed from r SubredditDrama because   Your post requires users to hunt for the drama   You linked to too much content for user",
+        "text_b": "Hey OxidadoGuillermez Thank you for your submission unfortunately it has been removed from r SubredditDrama because   Your post requires users to hunt for the drama   You linked to too much content fo",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.965,
+        "text_a": "The only point you ll ever have is that you represent the sad fedora wearing bloated face of capitalism in the 21st century   Unfairly made famous and rich through copied ideas and appealing to kids A",
+        "text_b": "The only point you ll ever have is that you represent the sad fedora wearing bloated face of capitalism in the 21st century   Unfairly made famous and rich through copied ideas and appealing to kids A",
+        "label_a": 0,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9623,
+        "text_a": "Snapshots   1 This Post archive org imgur com a QfyTHkt megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it oi8ykf9v3wp21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9576,
+        "text_a": "Snapshots   1 This Post archive org imgur com gallery kwe4dSO megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it rdjlprcc79g21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9558,
+        "text_a": "The only point you ll ever have is that you represent the sad fedora wearing bloated face of capitalism in the 21st century   Unfairly made famous and rich through copied ideas and appealing to kids A",
+        "text_b": "The only point you ll ever have is that you represent the sad fedora wearing bloated face of capitalism in the 21st century   Unfairly made famous and rich through copied ideas and appealing to kids A",
+        "label_a": 1,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9543,
+        "text_a": "Snapshots   1 This Post archive org i redd it wd2275f27ar21 png megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org imgur com gallery kwe4dSO megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9535,
+        "text_a": "Snapshots   1 This Post archive org imgur com a QfyTHkt megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it rdjlprcc79g21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.95,
+        "text_a": "Snapshots   1 This Post archive org imgur com a QfyTHkt megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it wd2275f27ar21 png megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9495,
+        "text_a": "Nah more gay tran pedo child cartoon programming   But the catholic pederast priests can burn too if that s what your into in my opinion in minecraft",
+        "text_b": "Nah more faggot tran pedo child cartoon programming   But the catholic pedo priests can burn too if that s what your into in my opinion in minecraft",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9484,
+        "text_a": "You have 4 links and not one of them is to information The signal to noise ratio of the shit I ve read from your links is absolutely abysmal nobody with a working brain would put time into reading suc",
+        "text_b": "You have 4 links and not one of them is to information The signal to noise ratio of the shit I ve read from your links is absolutely abysmal nobody with a working brain would put time into reading suc",
+        "label_a": 1,
+        "label_b": 1
+      },
+      {
+        "sim": 0.9463,
+        "text_a": "Snapshots   1 This Post archive org imgur com gallery kwe4dSO megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it hcielaou43r21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      },
+      {
+        "sim": 0.9393,
+        "text_a": "Snapshots   1 This Post archive org imgur com a QfyTHkt megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "text_b": "Snapshots   1 This Post archive org i redd it hcielaou43r21 jpg megalodon jp simple decide archive is   I am a bot Info r SnapshillBot Contact message compose to r SnapshillBot",
+        "label_a": 0,
+        "label_b": 0
+      }
+    ]
+  }
+}
